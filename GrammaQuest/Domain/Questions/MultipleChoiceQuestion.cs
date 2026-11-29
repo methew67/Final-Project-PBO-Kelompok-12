@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 
 namespace GrammaQuest.Domain.Questions;
 
@@ -47,7 +49,7 @@ public sealed class MultipleChoiceQuestion : Question
             throw new InvalidQuestionException("Correct Answer must be available options.");
         }
 
-        if (string.IsNullOrWhiteSpace(Explanation))
+        if (string.IsNullOrWhiteSpace(explanation))
         {
             throw new InvalidQuestionException("Explanation cannot be empty");
         }
