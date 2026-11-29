@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Simple Present Tense",
+    "description": "Dipakai untuk kebiasaan, fakta, dan kegiatan rutin. Untuk subjek he/she/it, verb ditambah -s/-es.",
+    "pattern": "S + V1 (s/es) + O",
+    "examples": [
+      "She reads a book every day.",
+      "They play football on Sunday.",
+      "The sun rises in the east."
+    ]
+  },
+  {
+    "title": "Past Tense",
+    "description": "Dipakai untuk kejadian yang sudah selesai di masa lampau. Verb memakai bentuk kedua (V2).",
+    "pattern": "S + V2 + O",
+    "examples": [
+      "I visited my grandmother yesterday.",
+      "He went to school by bus.",
+      "We watched a movie last night."
+    ]
+  },
+  {
+    "title": "Preposition",
+    "description": "Kata depan untuk menunjukkan waktu atau tempat. At untuk waktu tepat/titik, on untuk hari/tanggal atau permukaan, in untuk bulan/tahun atau ruang tertutup.",
+    "pattern": "S + V + preposition (in / on / at) + place/time",
+    "examples": [
+      "The class starts at 7 o'clock.",
+      "My birthday is on Monday.",
+      "She lives in Surakarta."
+    ]
+  },
+  {
+    "title": "Sentence Connection",
+    "description": "Kata penghubung untuk menggabungkan dua kalimat: and (tambahan), but (pertentangan), because (alasan), so (akibat).",
+    "pattern": "Sentence 1 + connector (and / but / because / so) + Sentence 2",
+    "examples": [
+      "I was tired, so I went to bed early.",
+      "She likes tea, but he likes coffee.",
+      "We stayed home because it rained."
+    ]
+  }
+]
