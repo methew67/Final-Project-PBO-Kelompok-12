@@ -1,8 +1,13 @@
-﻿using System;
+﻿
+namespace GrammaQuest.Domain;
 
-public class Class1
-{
-	public Class1()
-	{
-	}
-}
+public sealed record QuestionResult(
+    string QuestionId,
+    string QuestionText,
+    string UserAnswer,
+    string CorrectAnswer,
+    bool IsCorrect,
+    string Explanation,
+    int MaximumPoints,
+    int EarnedPoints
+);
