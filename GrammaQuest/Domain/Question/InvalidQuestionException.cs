@@ -1,8 +1,12 @@
 ﻿using System;
 
-public class Class1
+
+namespace GrammaQuest.Domain.Questions;
+
+public sealed class InvalidQuestionException : Exception
 {
-	public Class1()
-	{
-	}
+    public InvalidQuestionException(string message)
+        : base(message)
+    {
+    }
 }
