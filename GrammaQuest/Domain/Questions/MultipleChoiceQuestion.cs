@@ -10,7 +10,7 @@ public sealed class MultipleChoiceQuestion : Question
 
     public IReadOnlyList<string> Options => _options;
 
-    public MultipleChoiceQuestion(string id, string questionText, IEnumerable<string> options, string correctAnswer, string Explanation, int points) : base(id,questionText,points)
+    public MultipleChoiceQuestion(string id, string questionText, IEnumerable<string> options, string correctAnswer, string explanation, int points) : base(id,questionText,points)
     {
         if (options is null)
         {
@@ -54,7 +54,7 @@ public sealed class MultipleChoiceQuestion : Question
 
         _options = optionList.AsReadOnly();
         _correctAnswer = normalizedAnswer;
-        _explanation = Explanation.Trim();
+        _explanation = explanation.Trim();
     }
 
     public override bool CheckAnswer(string? answer)

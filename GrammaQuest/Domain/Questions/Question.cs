@@ -25,7 +25,7 @@ public abstract class Question
             throw new InvalidQuestionException("Question points must be greater than zero.");
         }
 
-        Id = id;
+        Id = id.Trim();
         QuestionText = questionText;
         Points = points;
     }
