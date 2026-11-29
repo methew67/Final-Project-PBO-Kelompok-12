@@ -9,7 +9,6 @@ public sealed class QuizCompletedEventArgs : EventArgs
 
     public QuizCompletedEventArgs(QuizResult result)
     {
-        Result = result;
-         ?? throw new ArgumentNullException(nameof(result));
+        Result = result ?? throw new ArgumentNullException(nameof(result));
     }
 }
