@@ -2,12 +2,12 @@
 
 namespace GrammaQuest.Domain.Questions;
 
-public sealed class TrueFalseQuetion : Question
+public sealed class TrueFalseQuestion : Question
 {
     private readonly bool _correctAnswer;
     private readonly string _explanation;
 
-    public TrueFalseQuetion(string id, string questionText, bool correctAnswer, string explanation, int points) : base (id, questionText, points)
+    public TrueFalseQuestion(string id, string questionText, bool correctAnswer, string explanation, int points) : base (id, questionText, points)
     {
         if(string.IsNullOrWhiteSpace(explanation))
         {

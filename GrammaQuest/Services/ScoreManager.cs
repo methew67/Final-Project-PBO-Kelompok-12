@@ -10,7 +10,7 @@ public sealed class ScoreManager
     {
         if (points < 0)
         {
-            throw new ArgumentOutOfrangeException(nameof(points), "Score Cannot be Negative");
+            throw new ArgumentOutOfRangeException(nameof(points), "Score Cannot be Negative");
         }
         _totalScore = checked(_totalScore + points);
     }

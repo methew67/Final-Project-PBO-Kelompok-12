@@ -10,7 +10,7 @@ public sealed class MultipleChoiceQuestion : Question
 
     public IReadOnlyList<string> Options => _options;
 
-    public MultipleChoiceQuestion(string id, string questionText, IEnumerable<string> options, string correctAnswer, string Explanation, int points)
+    public MultipleChoiceQuestion(string id, string questionText, IEnumerable<string> options, string correctAnswer, string Explanation, int points) : base(id,questionText,points)
     {
         if (options is null)
         {
