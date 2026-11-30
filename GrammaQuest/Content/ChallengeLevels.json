@@ -1,0 +1,19 @@
+{
+  "levels": [
+    {
+      "name": "Easy",
+      "passingScore": 0,
+      "questions": []
+    },
+    {
+      "name": "Normal",
+      "passingScore": 0,
+      "questions": []
+    },
+    {
+      "name": "Hard",
+      "passingScore": 0,
+      "questions": []
+    }
+  ]
+}
