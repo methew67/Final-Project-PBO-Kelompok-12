@@ -121,7 +121,7 @@ public class LearningForm : Form
         QuizRequested?.Invoke(this, m);
 
         // SEMENTARA: ganti dengan membuka QuizForm setelah Quiz dari Fateh tersambung
-        MessageBox.Show($"Kuis untuk \"{m.Title}\" akan tersambung setelah Quiz dari Fateh masuk.",
+        MessageBox.Show($"Kuis untuk \"{m.Title}\" akan terbuka setelah Quiz dari Fateh masuk.",
             "GrammaQuest", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 }
