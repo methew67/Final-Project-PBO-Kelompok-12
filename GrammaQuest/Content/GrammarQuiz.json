@@ -1,0 +1,1584 @@
+{
+  "topics": [
+    {
+      "topic": "Simple Present Tense",
+      "questions": [
+        {
+          "id": "SP-01",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "She ___ to school every day.",
+          "options": [
+            "go",
+            "goes",
+            "went",
+            "going"
+          ],
+          "correct": "goes",
+          "explanation": "Subjek 'she' (orang ketiga tunggal) pada Simple Present memakai verb + s/es, jadi 'goes'."
+        },
+        {
+          "id": "SP-02",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "They ___ football on Sunday.",
+          "options": [
+            "plays",
+            "play",
+            "playing",
+            "played"
+          ],
+          "correct": "play",
+          "explanation": "Subjek 'they' jamak, jadi verb memakai bentuk dasar (V1) tanpa -s."
+        },
+        {
+          "id": "SP-03",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "My father ___ a newspaper every morning.",
+          "options": [
+            "read",
+            "reads",
+            "reading",
+            "readed"
+          ],
+          "correct": "reads",
+          "explanation": "'My father' tunggal (he) dan kebiasaan rutin, sehingga verb ditambah -s: 'reads'."
+        },
+        {
+          "id": "SP-04",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "I ___ breakfast at 6 o'clock.",
+          "options": [
+            "eat",
+            "eats",
+            "eating",
+            "ate"
+          ],
+          "correct": "eat",
+          "explanation": "Subjek 'I' memakai V1 tanpa -s. 'Ate' adalah bentuk lampau, tidak cocok untuk kebiasaan."
+        },
+        {
+          "id": "SP-05",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "The sentence 'He walk to school every day' is correct.",
+          "correct": "false",
+          "explanation": "Salah. Subjek 'he' tunggal, jadi verb harus 'walks': 'He walks to school every day.'"
+        },
+        {
+          "id": "SP-06",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The sun ___ in the east.",
+          "options": [
+            "rise",
+            "rises",
+            "rising",
+            "rose"
+          ],
+          "correct": "rises",
+          "explanation": "Ini fakta umum, dan 'the sun' tunggal (it), sehingga verb memakai -s: 'rises'."
+        },
+        {
+          "id": "SP-07",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "We ___ English on Monday.",
+          "options": [
+            "study",
+            "studies",
+            "studied",
+            "studying"
+          ],
+          "correct": "study",
+          "explanation": "Subjek 'we' memakai V1. 'Studies' hanya untuk he/she/it."
+        },
+        {
+          "id": "SP-08",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "Dina ___ her teeth twice a day.",
+          "options": [
+            "brush",
+            "brushes",
+            "brushing",
+            "brushed"
+          ],
+          "correct": "brushes",
+          "explanation": "'Dina' tunggal (she). Verb berakhiran -sh ditambah -es, jadi 'brushes'."
+        },
+        {
+          "id": "SP-09",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "Birds ___ in the sky.",
+          "options": [
+            "fly",
+            "flies",
+            "flying",
+            "flew"
+          ],
+          "correct": "fly",
+          "explanation": "'Birds' jamak, jadi verb tetap V1: 'fly'."
+        },
+        {
+          "id": "SP-10",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "Simple Present Tense is used to talk about habits and facts.",
+          "correct": "true",
+          "explanation": "Benar. Simple Present dipakai untuk kebiasaan, kegiatan rutin, dan fakta umum."
+        },
+        {
+          "id": "SP-11",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "Andi ___ his homework after school.",
+          "options": [
+            "do",
+            "does",
+            "doing",
+            "did"
+          ],
+          "correct": "does",
+          "explanation": "'Andi' tunggal (he). Verb 'do' berubah menjadi 'does' untuk he/she/it."
+        },
+        {
+          "id": "SP-12",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "She ___ not like spicy food.",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "are"
+          ],
+          "correct": "does",
+          "explanation": "Kalimat negatif Simple Present memakai do/does + not + V1. Untuk 'she' dipakai 'does not'."
+        },
+        {
+          "id": "SP-13",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "They don't ___ to the library on Friday.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "went"
+          ],
+          "correct": "go",
+          "explanation": "Setelah 'don't' atau 'doesn't', verb selalu kembali ke bentuk dasar (V1): 'go'."
+        },
+        {
+          "id": "SP-14",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "___ you play badminton every week?",
+          "options": [
+            "Do",
+            "Does",
+            "Are",
+            "Is"
+          ],
+          "correct": "Do",
+          "explanation": "Pertanyaan Simple Present dengan subjek 'you' diawali 'Do'. 'Does' untuk he/she/it."
+        },
+        {
+          "id": "SP-15",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "The sentence 'Does she likes pizza?' is correct.",
+          "correct": "false",
+          "explanation": "Salah. Setelah 'does', verb memakai V1 tanpa -s: 'Does she like pizza?'"
+        },
+        {
+          "id": "SP-16",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "My mother ___ the dishes every evening.",
+          "options": [
+            "wash",
+            "washes",
+            "washing",
+            "washed"
+          ],
+          "correct": "washes",
+          "explanation": "'My mother' tunggal (she) dan verb berakhiran -sh, sehingga ditambah -es: 'washes'."
+        },
+        {
+          "id": "SP-17",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The baby ___ a lot at night.",
+          "options": [
+            "cry",
+            "cries",
+            "crying",
+            "cried"
+          ],
+          "correct": "cries",
+          "explanation": "'The baby' tunggal. Verb berakhiran konsonan + y, y berubah menjadi -ies: cry menjadi cries."
+        },
+        {
+          "id": "SP-18",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "___ your sister ride a bike to school?",
+          "options": [
+            "Do",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "correct": "Does",
+          "explanation": "'Your sister' tunggal (she), jadi pertanyaan diawali 'Does' diikuti verb V1: 'ride'."
+        },
+        {
+          "id": "SP-19",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The train ___ at 7 o'clock every morning.",
+          "options": [
+            "leave",
+            "leaves",
+            "leaving",
+            "left"
+          ],
+          "correct": "leaves",
+          "explanation": "Jadwal rutin memakai Simple Present. 'The train' tunggal (it), maka 'leaves'."
+        },
+        {
+          "id": "SP-20",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "We use 'doesn't' with I, you, we, and they.",
+          "correct": "false",
+          "explanation": "Salah. 'Doesn't' hanya untuk he/she/it. Untuk I, you, we, they dipakai 'don't'."
+        },
+        {
+          "id": "SP-21",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Which sentence is correct?",
+          "options": [
+            "She don't like coffee.",
+            "She doesn't likes coffee.",
+            "She doesn't like coffee.",
+            "She not like coffee."
+          ],
+          "correct": "She doesn't like coffee.",
+          "explanation": "Untuk 'she' dipakai 'doesn't' + V1. Verb setelah doesn't tidak boleh memakai -s."
+        },
+        {
+          "id": "SP-22",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Mr. Budi ___ cars at a garage.",
+          "options": [
+            "fix",
+            "fixes",
+            "fixing",
+            "fixed"
+          ],
+          "correct": "fixes",
+          "explanation": "'Mr. Budi' tunggal. Verb berakhiran -x ditambah -es, jadi 'fixes'."
+        },
+        {
+          "id": "SP-23",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The teacher ___ the students every day.",
+          "options": [
+            "teach",
+            "teaches",
+            "teaching",
+            "taught"
+          ],
+          "correct": "teaches",
+          "explanation": "'The teacher' tunggal. Verb berakhiran -ch ditambah -es: teach menjadi teaches."
+        },
+        {
+          "id": "SP-24",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Tono and his friends ___ to school by bike.",
+          "options": [
+            "goes",
+            "go",
+            "going",
+            "went"
+          ],
+          "correct": "go",
+          "explanation": "'Tono and his friends' adalah subjek jamak (they), sehingga verb memakai V1: 'go'."
+        },
+        {
+          "id": "SP-25",
+          "type": "true_false",
+          "difficulty": "hard",
+          "text": "The sentence 'Every student has a book' uses Simple Present Tense correctly.",
+          "correct": "true",
+          "explanation": "Benar. 'Every student' dianggap tunggal, dan 'have' berubah menjadi 'has' untuk he/she/it."
+        },
+        {
+          "id": "SP-26",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "My sister ___ not eat meat. She is a vegetarian.",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "are"
+          ],
+          "correct": "does",
+          "explanation": "'My sister' tunggal (she), sehingga negatifnya 'does not' + V1 ('eat')."
+        },
+        {
+          "id": "SP-27",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "On Sundays, Lina ___ her grandmother.",
+          "options": [
+            "visit",
+            "visits",
+            "visiting",
+            "visited"
+          ],
+          "correct": "visits",
+          "explanation": "Kegiatan rutin ('on Sundays') memakai Simple Present. 'Lina' tunggal, jadi 'visits'."
+        },
+        {
+          "id": "SP-28",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The earth ___ around the sun.",
+          "options": [
+            "move",
+            "moves",
+            "moving",
+            "moved"
+          ],
+          "correct": "moves",
+          "explanation": "Fakta ilmiah memakai Simple Present. 'The earth' tunggal (it), jadi 'moves'."
+        },
+        {
+          "id": "SP-29",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "___ your parents work in Surabaya?",
+          "options": [
+            "Do",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "correct": "Do",
+          "explanation": "'Your parents' jamak (they), jadi pertanyaan diawali 'Do', bukan 'Does'."
+        },
+        {
+          "id": "SP-30",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Choose the correct sentence.",
+          "options": [
+            "He go to the market on Sundays.",
+            "He goes to the market on Sundays.",
+            "He going to the market on Sundays.",
+            "He gone to the market on Sundays."
+          ],
+          "correct": "He goes to the market on Sundays.",
+          "explanation": "Subjek 'he' memakai verb + es. Verb 'go' berakhiran -o, sehingga menjadi 'goes'."
+        }
+      ]
+    },
+    {
+      "topic": "Past Tense",
+      "questions": [
+        {
+          "id": "PT-01",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "I ___ my grandmother yesterday.",
+          "options": [
+            "visit",
+            "visited",
+            "visiting",
+            "visits"
+          ],
+          "correct": "visited",
+          "explanation": "'Yesterday' menunjukkan masa lampau. Verb beraturan ditambah -ed: visit menjadi visited."
+        },
+        {
+          "id": "PT-02",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "She ___ to Bali last year.",
+          "options": [
+            "go",
+            "goes",
+            "went",
+            "gone"
+          ],
+          "correct": "went",
+          "explanation": "'Last year' menunjukkan masa lampau. 'Go' adalah verb tak beraturan, bentuk keduanya 'went'."
+        },
+        {
+          "id": "PT-03",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "We ___ a movie last night.",
+          "options": [
+            "watch",
+            "watched",
+            "watching",
+            "watches"
+          ],
+          "correct": "watched",
+          "explanation": "'Last night' adalah penanda lampau. Verb beraturan 'watch' menjadi 'watched'."
+        },
+        {
+          "id": "PT-04",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "He ___ breakfast at 6 this morning.",
+          "options": [
+            "eat",
+            "ate",
+            "eaten",
+            "eating"
+          ],
+          "correct": "ate",
+          "explanation": "Kejadian sudah selesai. 'Eat' tak beraturan, bentuk V2-nya 'ate' (eaten adalah V3)."
+        },
+        {
+          "id": "PT-05",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "The sentence 'Yesterday I play football' is correct.",
+          "correct": "false",
+          "explanation": "Salah. Karena ada 'yesterday', verb harus bentuk lampau: 'Yesterday I played football.'"
+        },
+        {
+          "id": "PT-06",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "My mother ___ a cake last Sunday.",
+          "options": [
+            "make",
+            "makes",
+            "made",
+            "making"
+          ],
+          "correct": "made",
+          "explanation": "'Last Sunday' adalah masa lampau. 'Make' tak beraturan, V2-nya 'made'."
+        },
+        {
+          "id": "PT-07",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "They ___ the door two minutes ago.",
+          "options": [
+            "close",
+            "closed",
+            "closing",
+            "closes"
+          ],
+          "correct": "closed",
+          "explanation": "'Two minutes ago' menunjukkan lampau. Verb berakhiran -e cukup ditambah -d: closed."
+        },
+        {
+          "id": "PT-08",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "Rina ___ a letter to her friend.",
+          "options": [
+            "write",
+            "wrote",
+            "written",
+            "writing"
+          ],
+          "correct": "wrote",
+          "explanation": "Kejadian sudah lewat. 'Write' tak beraturan, V2-nya 'wrote' (written adalah V3)."
+        },
+        {
+          "id": "PT-09",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The students ___ in the classroom yesterday.",
+          "options": [
+            "study",
+            "studies",
+            "studied",
+            "studying"
+          ],
+          "correct": "studied",
+          "explanation": "Verb berakhiran konsonan + y mengubah y menjadi -ied pada bentuk lampau: study menjadi studied."
+        },
+        {
+          "id": "PT-10",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "Past Tense is used for events that finished in the past.",
+          "correct": "true",
+          "explanation": "Benar. Simple Past Tense dipakai untuk kejadian yang sudah selesai di masa lampau."
+        },
+        {
+          "id": "PT-11",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "I ___ a new bag last week.",
+          "options": [
+            "buy",
+            "buys",
+            "bought",
+            "buying"
+          ],
+          "correct": "bought",
+          "explanation": "'Last week' menunjukkan lampau. 'Buy' tak beraturan, bentuk lampaunya 'bought'."
+        },
+        {
+          "id": "PT-12",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "She ___ the bus to school yesterday.",
+          "options": [
+            "take",
+            "takes",
+            "took",
+            "taking"
+          ],
+          "correct": "took",
+          "explanation": "Ada penanda 'yesterday'. 'Take' tak beraturan, V2-nya 'took'."
+        },
+        {
+          "id": "PT-13",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "They ___ at home last night.",
+          "options": [
+            "was",
+            "were",
+            "are",
+            "is"
+          ],
+          "correct": "were",
+          "explanation": "Bentuk lampau dari 'be' untuk subjek jamak (they, we, you) adalah 'were'."
+        },
+        {
+          "id": "PT-14",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "He ___ sick yesterday, so he stayed at home.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "are"
+          ],
+          "correct": "was",
+          "explanation": "Bentuk lampau 'be' untuk I, he, she, it adalah 'was'."
+        },
+        {
+          "id": "PT-15",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "The past form of 'see' is 'seed'.",
+          "correct": "false",
+          "explanation": "Salah. 'See' adalah verb tak beraturan, bentuk lampaunya 'saw'."
+        },
+        {
+          "id": "PT-16",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "Dimas didn't ___ his homework.",
+          "options": [
+            "do",
+            "did",
+            "done",
+            "does"
+          ],
+          "correct": "do",
+          "explanation": "Setelah 'didn't', verb kembali ke bentuk dasar (V1), bukan bentuk lampau: 'didn't do'."
+        },
+        {
+          "id": "PT-17",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "___ you watch TV last night?",
+          "options": [
+            "Do",
+            "Did",
+            "Are",
+            "Were"
+          ],
+          "correct": "Did",
+          "explanation": "Pertanyaan Simple Past dengan verb biasa diawali 'Did' + subjek + V1."
+        },
+        {
+          "id": "PT-18",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "My uncle ___ a car last month.",
+          "options": [
+            "drive",
+            "drove",
+            "driven",
+            "drives"
+          ],
+          "correct": "drove",
+          "explanation": "'Last month' menunjukkan lampau. 'Drive' tak beraturan, V2-nya 'drove'."
+        },
+        {
+          "id": "PT-19",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The baby ___ all night.",
+          "options": [
+            "cry",
+            "cries",
+            "cried",
+            "crying"
+          ],
+          "correct": "cried",
+          "explanation": "Verb konsonan + y berubah menjadi -ied pada lampau: cry menjadi cried."
+        },
+        {
+          "id": "PT-20",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "In the sentence 'She didn't went to school', the verb form is correct.",
+          "correct": "false",
+          "explanation": "Salah. Setelah 'didn't' verb memakai V1: 'She didn't go to school.'"
+        },
+        {
+          "id": "PT-21",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Which sentence is correct?",
+          "options": [
+            "He didn't came yesterday.",
+            "He didn't come yesterday.",
+            "He not came yesterday.",
+            "He doesn't came yesterday."
+          ],
+          "correct": "He didn't come yesterday.",
+          "explanation": "Negatif lampau memakai 'didn't' + V1. Tanda lampau cukup di 'didn't', verb tetap 'come'."
+        },
+        {
+          "id": "PT-22",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Did she ___ the exam last month?",
+          "options": [
+            "pass",
+            "passed",
+            "passes",
+            "passing"
+          ],
+          "correct": "pass",
+          "explanation": "Pada pertanyaan dengan 'did', verb utama memakai V1: 'Did she pass...?'"
+        },
+        {
+          "id": "PT-23",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "I ___ my keys, so I couldn't open the door.",
+          "options": [
+            "lose",
+            "lost",
+            "losing",
+            "loses"
+          ],
+          "correct": "lost",
+          "explanation": "Kejadian lampau. 'Lose' tak beraturan, bentuk lampaunya 'lost'."
+        },
+        {
+          "id": "PT-24",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Last Sunday, my parents and I ___ at the zoo.",
+          "options": [
+            "was",
+            "were",
+            "am",
+            "are"
+          ],
+          "correct": "were",
+          "explanation": "'My parents and I' adalah subjek jamak, sehingga bentuk lampau 'be' adalah 'were'."
+        },
+        {
+          "id": "PT-25",
+          "type": "true_false",
+          "difficulty": "hard",
+          "text": "The sentence 'Did he finished his work?' is correct.",
+          "correct": "false",
+          "explanation": "Salah. Setelah 'did', verb memakai V1: 'Did he finish his work?'"
+        },
+        {
+          "id": "PT-26",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "What did Sinta do last weekend? She ___ a book.",
+          "options": [
+            "read",
+            "reads",
+            "readed",
+            "reading"
+          ],
+          "correct": "read",
+          "explanation": "'Read' adalah verb tak beraturan yang ejaannya sama di V1 dan V2 (V2 dibaca 'red'). Karena 'last weekend', dipakai bentuk lampau."
+        },
+        {
+          "id": "PT-27",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Choose the correct sentence.",
+          "options": [
+            "Tom sleeped for ten hours.",
+            "Tom slept for ten hours.",
+            "Tom sleep for ten hours.",
+            "Tom sleeps for ten hours."
+          ],
+          "correct": "Tom slept for ten hours.",
+          "explanation": "'Sleep' tak beraturan, bentuk lampaunya 'slept', bukan 'sleeped'."
+        },
+        {
+          "id": "PT-28",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "___ your brother at school yesterday?",
+          "options": [
+            "Was",
+            "Were",
+            "Did",
+            "Do"
+          ],
+          "correct": "Was",
+          "explanation": "Kalimat dengan 'be' (di sekolah) tidak memakai 'did'. 'Your brother' tunggal, jadi 'Was'."
+        },
+        {
+          "id": "PT-29",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "They ___ not go to school because it was a holiday.",
+          "options": [
+            "do",
+            "does",
+            "did",
+            "were"
+          ],
+          "correct": "did",
+          "explanation": "Negatif lampau dengan verb biasa memakai 'did not' + V1 ('go')."
+        },
+        {
+          "id": "PT-30",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The farmer ___ rice in the field last year.",
+          "options": [
+            "grow",
+            "grew",
+            "grown",
+            "growing"
+          ],
+          "correct": "grew",
+          "explanation": "'Last year' menunjukkan lampau. 'Grow' tak beraturan, V2-nya 'grew' (grown adalah V3)."
+        }
+      ]
+    },
+    {
+      "topic": "Preposition",
+      "questions": [
+        {
+          "id": "PR-01",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The class starts ___ 7 o'clock.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "at",
+          "explanation": "'At' dipakai untuk waktu yang tepat (jam), misalnya at 7 o'clock."
+        },
+        {
+          "id": "PR-02",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "My birthday is ___ Monday.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "correct": "on",
+          "explanation": "'On' dipakai untuk nama hari dan tanggal: on Monday."
+        },
+        {
+          "id": "PR-03",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "She lives ___ Surakarta.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "in",
+          "explanation": "'In' dipakai untuk kota, negara, atau area yang luas."
+        },
+        {
+          "id": "PR-04",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "We have a holiday ___ December.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "correct": "in",
+          "explanation": "'In' dipakai untuk bulan dan tahun: in December."
+        },
+        {
+          "id": "PR-05",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "We say 'on Sunday'.",
+          "correct": "true",
+          "explanation": "Benar. Nama hari memakai preposisi 'on'."
+        },
+        {
+          "id": "PR-06",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The book is ___ the table.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "on",
+          "explanation": "'On' dipakai untuk benda yang berada di atas permukaan, seperti buku di atas meja."
+        },
+        {
+          "id": "PR-07",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "I wake up ___ the morning.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "in",
+          "explanation": "Bagian hari seperti morning, afternoon, dan evening memakai 'in'."
+        },
+        {
+          "id": "PR-08",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "We sleep ___ night.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "correct": "at",
+          "explanation": "Pengecualian yang perlu dihafal: 'at night' (bukan 'in the night')."
+        },
+        {
+          "id": "PR-09",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The students are ___ the classroom.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "of"
+          ],
+          "correct": "in",
+          "explanation": "'In' dipakai untuk berada di dalam ruang tertutup, seperti kelas."
+        },
+        {
+          "id": "PR-10",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "We say 'in 7 o'clock'.",
+          "correct": "false",
+          "explanation": "Salah. Jam yang tepat memakai 'at': 'at 7 o'clock'."
+        },
+        {
+          "id": "PR-11",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "My brother was born ___ 2012.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "in",
+          "explanation": "Tahun memakai 'in': in 2012."
+        },
+        {
+          "id": "PR-12",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "We have a meeting ___ 17 August.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "correct": "on",
+          "explanation": "Tanggal lengkap (hari dan bulan) memakai 'on': on 17 August."
+        },
+        {
+          "id": "PR-13",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The picture is ___ the wall.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "on",
+          "explanation": "Benda yang menempel pada permukaan, seperti dinding, memakai 'on'."
+        },
+        {
+          "id": "PR-14",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "She is waiting ___ the bus stop.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "at",
+          "explanation": "'At' dipakai untuk titik atau tempat tertentu, seperti halte bus."
+        },
+        {
+          "id": "PR-15",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "We say 'in Saturday'.",
+          "correct": "false",
+          "explanation": "Salah. Nama hari memakai 'on': 'on Saturday'."
+        },
+        {
+          "id": "PR-16",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The shop is ___ the bank and the school.",
+          "options": [
+            "between",
+            "under",
+            "at",
+            "on"
+          ],
+          "correct": "between",
+          "explanation": "'Between' dipakai untuk posisi di antara dua benda atau tempat."
+        },
+        {
+          "id": "PR-17",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The bakery is ___ the post office. They are side by side.",
+          "options": [
+            "next to",
+            "under",
+            "in",
+            "at"
+          ],
+          "correct": "next to",
+          "explanation": "'Next to' berarti di sebelah, untuk dua tempat yang bersebelahan."
+        },
+        {
+          "id": "PR-18",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The cat is ___ the bed. (di bawah)",
+          "options": [
+            "under",
+            "at",
+            "to",
+            "of"
+          ],
+          "correct": "under",
+          "explanation": "'Under' berarti di bawah suatu benda."
+        },
+        {
+          "id": "PR-19",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "We eat lunch ___ noon.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "of"
+          ],
+          "correct": "at",
+          "explanation": "'At noon' adalah ungkapan waktu tepat, memakai 'at' seperti 'at night' dan 'at midnight'."
+        },
+        {
+          "id": "PR-20",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "We use 'at' for an exact time, such as 'at 9 o'clock'.",
+          "correct": "true",
+          "explanation": "Benar. Jam yang tepat selalu memakai preposisi 'at'."
+        },
+        {
+          "id": "PR-21",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Which sentence is correct?",
+          "options": [
+            "I will meet you in 5 o'clock.",
+            "I will meet you at 5 o'clock.",
+            "I will meet you on 5 o'clock.",
+            "I will meet you to 5 o'clock."
+          ],
+          "correct": "I will meet you at 5 o'clock.",
+          "explanation": "Waktu yang tepat (jam) memakai 'at'."
+        },
+        {
+          "id": "PR-22",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "I have a swimming class ___ Saturday morning.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "correct": "on",
+          "explanation": "Jika bagian hari digabung dengan nama hari (Saturday morning), preposisinya 'on'. Bandingkan: 'in the morning'."
+        },
+        {
+          "id": "PR-23",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "She is standing ___ front of the class.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "correct": "in",
+          "explanation": "Ungkapan tetap: 'in front of' berarti di depan."
+        },
+        {
+          "id": "PR-24",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The cat is sitting ___ the two boxes.",
+          "options": [
+            "between",
+            "under",
+            "at",
+            "on"
+          ],
+          "correct": "between",
+          "explanation": "'Between' dipakai untuk posisi di antara dua benda."
+        },
+        {
+          "id": "PR-25",
+          "type": "true_false",
+          "difficulty": "hard",
+          "text": "We say 'in the morning' in general, but 'on the morning of my birthday' for a specific day.",
+          "correct": "true",
+          "explanation": "Benar. Bagian hari secara umum memakai 'in', tetapi jika merujuk hari tertentu memakai 'on'."
+        },
+        {
+          "id": "PR-26",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "He was born ___ Surabaya ___ 5 May 2013.",
+          "options": [
+            "in – on",
+            "on – in",
+            "at – at",
+            "in – in"
+          ],
+          "correct": "in – on",
+          "explanation": "Kota memakai 'in' (in Surabaya), tanggal lengkap memakai 'on' (on 5 May 2013)."
+        },
+        {
+          "id": "PR-27",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Choose the sentence with a mistake.",
+          "options": [
+            "I study in the morning.",
+            "We play on Sunday.",
+            "She comes at 8 o'clock.",
+            "He lives at Jakarta."
+          ],
+          "correct": "He lives at Jakarta.",
+          "explanation": "Kota memakai 'in': 'He lives in Jakarta.' Tiga kalimat lainnya sudah benar."
+        },
+        {
+          "id": "PR-28",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The meeting is ___ 9 a.m. ___ Friday.",
+          "options": [
+            "at – on",
+            "on – at",
+            "in – on",
+            "at – in"
+          ],
+          "correct": "at – on",
+          "explanation": "Jam tepat memakai 'at' (at 9 a.m.), nama hari memakai 'on' (on Friday)."
+        },
+        {
+          "id": "PR-29",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "There is a poster ___ the wall ___ my room.",
+          "options": [
+            "on – in",
+            "in – on",
+            "at – in",
+            "on – at"
+          ],
+          "correct": "on – in",
+          "explanation": "Poster menempel di permukaan dinding (on the wall), dan dinding itu berada di dalam ruangan (in my room)."
+        },
+        {
+          "id": "PR-30",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "My grandparents live ___ a small village ___ East Java.",
+          "options": [
+            "in – in",
+            "on – in",
+            "at – on",
+            "in – at"
+          ],
+          "correct": "in – in",
+          "explanation": "Desa dan provinsi adalah area, sehingga keduanya memakai 'in'."
+        }
+      ]
+    },
+    {
+      "topic": "Sentence Connection",
+      "questions": [
+        {
+          "id": "SC-01",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "I like tea ___ I like coffee.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "so"
+          ],
+          "correct": "and",
+          "explanation": "'And' menambahkan informasi yang sejalan: suka teh dan suka kopi."
+        },
+        {
+          "id": "SC-02",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "She is smart ___ diligent.",
+          "options": [
+            "and",
+            "but",
+            "so",
+            "because"
+          ],
+          "correct": "and",
+          "explanation": "Dua sifat positif yang sejalan dihubungkan dengan 'and'."
+        },
+        {
+          "id": "SC-03",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "I wanted to play outside, ___ it was raining.",
+          "options": [
+            "and",
+            "but",
+            "so",
+            "because"
+          ],
+          "correct": "but",
+          "explanation": "'But' menunjukkan pertentangan: ingin bermain di luar, tetapi hujan."
+        },
+        {
+          "id": "SC-04",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "He is tired, ___ he goes to bed early.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "'So' menunjukkan akibat. Lelah (sebab), maka tidur lebih awal (akibat)."
+        },
+        {
+          "id": "SC-05",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "'Because' is used to give a reason.",
+          "correct": "true",
+          "explanation": "Benar. 'Because' (karena) diikuti alasan dari suatu kejadian."
+        },
+        {
+          "id": "SC-06",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "We stayed at home ___ it rained.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Hujan adalah alasan kami tetap di rumah, jadi memakai 'because'."
+        },
+        {
+          "id": "SC-07",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "The soup is hot, ___ I wait for a minute.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Sup panas menyebabkan saya menunggu. Hubungan akibat memakai 'so'."
+        },
+        {
+          "id": "SC-08",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "Rina is small, ___ she is strong.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "so"
+          ],
+          "correct": "but",
+          "explanation": "Kecil dan kuat saling bertentangan, sehingga memakai 'but'."
+        },
+        {
+          "id": "SC-09",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "text": "He studies hard ___ he wants to pass the test.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Ingin lulus ujian adalah alasan belajar giat, jadi 'because'."
+        },
+        {
+          "id": "SC-10",
+          "type": "true_false",
+          "difficulty": "easy",
+          "text": "We use 'but' to show a difference or contrast between two ideas.",
+          "correct": "true",
+          "explanation": "Benar. 'But' (tetapi) menghubungkan dua gagasan yang berlawanan."
+        },
+        {
+          "id": "SC-11",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "It was very cold, ___ I wore a jacket.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Cuaca dingin (sebab) membuat saya memakai jaket (akibat), maka 'so'."
+        },
+        {
+          "id": "SC-12",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "I was late ___ I woke up at 7 o'clock.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Bangun jam 7 adalah alasan terlambat, sehingga memakai 'because'."
+        },
+        {
+          "id": "SC-13",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "My sister likes cats, ___ she is afraid of dogs.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "so"
+          ],
+          "correct": "but",
+          "explanation": "Suka kucing, tetapi takut anjing. Dua hal yang berlawanan memakai 'but'."
+        },
+        {
+          "id": "SC-14",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "Dina didn't come to school ___ she was sick.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Sakit adalah alasan Dina tidak masuk sekolah, jadi 'because'."
+        },
+        {
+          "id": "SC-15",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "In 'He was hungry, so he ate a sandwich', the word 'so' shows a result.",
+          "correct": "true",
+          "explanation": "Benar. Lapar adalah sebab, makan sandwich adalah akibat yang ditandai 'so'."
+        },
+        {
+          "id": "SC-16",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The test was difficult, ___ I got a good score.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "so"
+          ],
+          "correct": "but",
+          "explanation": "Ujian sulit tetapi nilainya bagus. Hasilnya bertentangan dengan harapan, jadi 'but'."
+        },
+        {
+          "id": "SC-17",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "I open the window ___ the room is hot.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Ruangan panas adalah alasan membuka jendela, sehingga 'because'."
+        },
+        {
+          "id": "SC-18",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "The movie was boring, ___ we left early.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Film membosankan menyebabkan kami pulang lebih awal. Akibat memakai 'so'."
+        },
+        {
+          "id": "SC-19",
+          "type": "multiple_choice",
+          "difficulty": "normal",
+          "text": "He is rich, ___ he is not arrogant.",
+          "options": [
+            "and",
+            "but",
+            "so",
+            "because"
+          ],
+          "correct": "but",
+          "explanation": "Biasanya orang kaya diharapkan sombong, tetapi ia tidak. Pertentangan memakai 'but'."
+        },
+        {
+          "id": "SC-20",
+          "type": "true_false",
+          "difficulty": "normal",
+          "text": "The sentence 'I was tired because I went to bed early' uses 'because' correctly.",
+          "correct": "false",
+          "explanation": "Salah. Tidur lebih awal bukan penyebab lelah. Yang benar: 'I went to bed early because I was tired.'"
+        },
+        {
+          "id": "SC-21",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Which sentence is correct?",
+          "options": [
+            "Because it rained, so we stayed home.",
+            "It rained, so we stayed home.",
+            "It rained because we stayed home.",
+            "We stayed home, but it rained."
+          ],
+          "correct": "It rained, so we stayed home.",
+          "explanation": "'Because' dan 'so' tidak dipakai bersamaan dalam satu kalimat. Hujan (sebab) lalu tetap di rumah (akibat) memakai 'so'."
+        },
+        {
+          "id": "SC-22",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Rina studied hard, ___ she passed the exam.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Belajar giat (sebab) menghasilkan lulus ujian (akibat), jadi memakai 'so'."
+        },
+        {
+          "id": "SC-23",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Rina passed the exam ___ she studied hard.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Susunan dibalik: akibat di depan, sebab di belakang, sehingga memakai 'because'."
+        },
+        {
+          "id": "SC-24",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "She has a bike, ___ she walks to school every day.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "and"
+          ],
+          "correct": "but",
+          "explanation": "Punya sepeda, tetapi memilih berjalan kaki. Hasilnya tidak sesuai dugaan, maka 'but'."
+        },
+        {
+          "id": "SC-25",
+          "type": "true_false",
+          "difficulty": "hard",
+          "text": "'He was sick, so he didn't go to school' means 'He didn't go to school because he was sick'.",
+          "correct": "true",
+          "explanation": "Benar. Kedua kalimat memiliki makna sama, hanya urutan sebab dan akibat yang dibalik."
+        },
+        {
+          "id": "SC-26",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "I wanted to buy a new phone, ___ I didn't have enough money.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "and"
+          ],
+          "correct": "but",
+          "explanation": "Keinginan membeli ponsel terhalang oleh uang yang kurang, jadi memakai 'but'."
+        },
+        {
+          "id": "SC-27",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The road was flooded, ___ the bus was late.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Banjir (sebab) membuat bus terlambat (akibat), sehingga 'so'."
+        },
+        {
+          "id": "SC-28",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "The bus was late ___ the road was flooded.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "because",
+          "explanation": "Kalimat ini menyebut akibat dulu, lalu alasannya (jalan banjir), sehingga memakai 'because'."
+        },
+        {
+          "id": "SC-29",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "He didn't bring an umbrella, ___ he got wet.",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "correct": "so",
+          "explanation": "Tidak membawa payung (sebab) membuatnya basah (akibat), jadi 'so'."
+        },
+        {
+          "id": "SC-30",
+          "type": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Choose the correct sentence.",
+          "options": [
+            "I was happy because I got a gift.",
+            "I was happy so I got a gift.",
+            "I was happy but I got a gift.",
+            "I got a gift because I was happy so."
+          ],
+          "correct": "I was happy because I got a gift.",
+          "explanation": "Mendapat hadiah adalah alasan senang, sehingga 'because'. Pilihan lain tidak logis atau memakai dua penghubung sekaligus."
+        }
+      ]
+    }
+  ]
+}
