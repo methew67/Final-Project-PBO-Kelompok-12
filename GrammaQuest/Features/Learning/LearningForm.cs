@@ -1,8 +1,11 @@
+using GrammaQuest.Services;
+
 namespace GrammaQuest.Features.Learning;
 
 public class LearningForm : Form
 {
     private readonly List<LearningMaterial> materials;
+    private readonly QuizManager quizManager;
 
     private readonly ListBox lstTopics = new();
     private readonly Label lblTitle = new();
@@ -15,11 +18,14 @@ public class LearningForm : Form
     // Form hanya memberi tahu "user mau kuis materi ini"; logika kuis ada di kelas logika (K7)
     public event EventHandler<LearningMaterial>? QuizRequested;
 
-    public LearningForm() : this(LoadMaterials()) { }
+    // Dipakai untuk tes mandiri. MainForm sebaiknya memakai constructor di bawah
+    // supaya QuizManager yang sama dipakai bersama ProgressManager (event QuizCompleted).
+    public LearningForm() : this(LoadMaterials(), new QuizManager(new ScoreManager())) { }
 
-    public LearningForm(List<LearningMaterial> materials)
+    public LearningForm(List<LearningMaterial> materials, QuizManager quizManager)
     {
-        this.materials = materials;
+        this.materials = materials ?? throw new ArgumentNullException(nameof(materials));
+        this.quizManager = quizManager ?? throw new ArgumentNullException(nameof(quizManager));
         BuildLayout();
 
         lstTopics.DataSource = this.materials;
@@ -33,7 +39,7 @@ public class LearningForm : Form
     }
 
     // Memuat 4 materi dari JSON, lalu memasang Quiz ke tiap materi
-    private static List<LearningMaterial> LoadMaterials()
+    public static List<LearningMaterial> LoadMaterials()
     {
         var materials = GrammarTopicLoader.Load();
         QuizBankLoader.AttachTo(materials);
@@ -72,7 +78,7 @@ public class LearningForm : Form
             Padding = new Padding(16, 0, 0, 0)
         };
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 10));
-                right.RowStyles.Add(new RowStyle(SizeType.Percent, 25));
+        right.RowStyles.Add(new RowStyle(SizeType.Percent, 25));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 35));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
@@ -128,9 +134,14 @@ public class LearningForm : Form
 
         QuizRequested?.Invoke(this, m);
 
-        // SEMENTARA: ganti dengan membuka QuizForm setelah QuizForm selesai dibuat
-        MessageBox.Show(
-            $"Kuis \"{m.Title}\" siap: {m.Quiz?.TotalQuestions} soal, skor maksimum {m.Quiz?.MaximumScore}.",
-            "GrammaQuest", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        if (m.Quiz is null)
+        {
+            MessageBox.Show("Materi ini belum memiliki kuis.",
+                "GrammaQuest", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            return;
+        }
+
+        using var quizForm = new QuizForm(m, quizManager);
+        quizForm.ShowDialog(this);
     }
 }
