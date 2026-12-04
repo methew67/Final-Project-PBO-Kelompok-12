@@ -15,7 +15,7 @@ public class LearningForm : Form
     // Form hanya memberi tahu "user mau kuis materi ini"; logika kuis ada di kelas logika (K7)
     public event EventHandler<LearningMaterial>? QuizRequested;
 
-    public LearningForm() : this(GrammarTopicLoader.Load()) { }
+    public LearningForm() : this(LoadMaterials()) { }
 
     public LearningForm(List<LearningMaterial> materials)
     {
@@ -30,6 +30,14 @@ public class LearningForm : Form
         btnBack.Click += (_, _) => Close();
 
         ShowSelectedMaterial();
+    }
+
+    // Memuat 4 materi dari JSON, lalu memasang Quiz ke tiap materi
+    private static List<LearningMaterial> LoadMaterials()
+    {
+        var materials = GrammarTopicLoader.Load();
+        QuizBankLoader.AttachTo(materials);
+        return materials;
     }
 
     private void BuildLayout()
@@ -64,7 +72,7 @@ public class LearningForm : Form
             Padding = new Padding(16, 0, 0, 0)
         };
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 10));
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 25));
+                right.RowStyles.Add(new RowStyle(SizeType.Percent, 25));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 35));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
@@ -120,8 +128,9 @@ public class LearningForm : Form
 
         QuizRequested?.Invoke(this, m);
 
-        // SEMENTARA: ganti dengan membuka QuizForm setelah Quiz dari Fateh tersambung
-        MessageBox.Show($"Kuis untuk \"{m.Title}\" akan terbuka setelah Quiz dari Fateh masuk.",
+        // SEMENTARA: ganti dengan membuka QuizForm setelah QuizForm selesai dibuat
+        MessageBox.Show(
+            $"Kuis \"{m.Title}\" siap: {m.Quiz?.TotalQuestions} soal, skor maksimum {m.Quiz?.MaximumScore}.",
             "GrammaQuest", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 }
