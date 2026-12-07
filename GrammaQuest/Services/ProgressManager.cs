@@ -1,10 +1,14 @@
 using System.Text.Json;
 using GrammaQuest.Abstractions;
+using GrammaQuest.Domain;
+using GrammaQuest.Infrastructure;
 
 namespace GrammaQuest.Services;
 
 public class ProgressManager
 {
+    private const double PassingRatio = 0.7;
+
     private readonly IStorage _storage;
     private readonly HashSet<string> _completedMaterials;
     private readonly HashSet<string> _unlockedLevels;
@@ -32,6 +36,29 @@ public class ProgressManager
             if (_unlockedLevels.Contains("Hard")) return "Hard";
             if (_unlockedLevels.Contains("Normal")) return "Normal";
             return "Easy";
+        }
+    }
+
+    public void SubscribeToQuizManager(QuizManager quizManager)
+    {
+        ArgumentNullException.ThrowIfNull(quizManager);
+        quizManager.QuizCompleted -= OnQuizCompleted;
+        quizManager.QuizCompleted += OnQuizCompleted;
+    }
+
+    private void OnQuizCompleted(object? sender, QuizCompletedEventArgs e)
+    {
+        QuizResult result = e.Result;
+
+        if (!result.QuizTitle.StartsWith("Kuis ", StringComparison.OrdinalIgnoreCase))
+        {
+            return;
+        }
+
+        int passingScore = (int)Math.Ceiling(result.MaximumScore * PassingRatio);
+        if (result.EarnedScore >= passingScore)
+        {
+            MarkMaterialCompleted(result.QuizId);
         }
     }
 
@@ -86,16 +113,19 @@ public class ProgressManager
     {
         ResetState();
 
-        string rawJson = _storage.Load();
-        if (string.IsNullOrWhiteSpace(rawJson))
-        {
-            return;
-        }
-
         try
         {
+            string rawJson = _storage.Load();
+            if (string.IsNullOrWhiteSpace(rawJson))
+            {
+                return;
+            }
+
             var snapshot = JsonSerializer.Deserialize<ProgressSnapshot>(rawJson);
-            if (snapshot is null) return;
+            if (snapshot is null)
+            {
+                throw new ProgressStorageException("Progress data is empty or invalid.");
+            }
 
             foreach (string material in snapshot.CompletedMaterials)
             {
@@ -115,7 +145,12 @@ public class ProgressManager
                     _levelHighScores[entry.Key.Trim()] = entry.Value;
             }
         }
-        catch (JsonException)
+        catch (JsonException ex)
+        {
+            ResetState();
+            throw new ProgressStorageException("Progress file is corrupted.", ex);
+        }
+        catch (ProgressStorageException)
         {
             ResetState();
             throw;
