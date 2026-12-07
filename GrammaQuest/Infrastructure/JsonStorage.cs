@@ -38,6 +38,10 @@ public class JsonStorage : IStorage, IDisposable
             writer.Write(data);
             writer.Flush();
         }
+        catch (Exception ex)
+        {
+            throw new ProgressStorageException("Failed to save progress to JSON file.", ex);
+        }
         finally
         {
             _activeStream?.Dispose();
@@ -59,6 +63,10 @@ public class JsonStorage : IStorage, IDisposable
             _activeStream = new FileStream(_filePath, FileMode.Open, FileAccess.Read, FileShare.Read);
             using var reader = new StreamReader(_activeStream, Encoding.UTF8, leaveOpen: false);
             return reader.ReadToEnd();
+        }
+        catch (Exception ex)
+        {
+            throw new ProgressStorageException("Failed to load progress from JSON file.", ex);
         }
         finally
         {

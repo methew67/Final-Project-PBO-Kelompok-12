@@ -15,7 +15,10 @@ static class Program
         ApplicationConfiguration.Initialize();
 
         using var storage = new JsonStorage();
+        var scoreManager = new ScoreManager();
+        var quizManager = new QuizManager(scoreManager);
         var progressManager = new ProgressManager(storage);
-        Application.Run(new MainForm(progressManager));
+
+        Application.Run(new MainForm(progressManager, quizManager));
     }
 }
