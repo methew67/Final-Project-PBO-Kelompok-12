@@ -48,3 +48,17 @@ penggunaan AI oleh **Matthew Adrian Putra (5025251252)** untuk bagian **Learning
 - Kode dan soal dari AI sudah disalin ke repo setelah dibaca dan dijalankan, bukan dipakai tanpa dibaca.
 - Bagian yang belum diverifikasi ditandai pada kolom verifikasi dan harus diperbarui sebelum pengumpulan akhir.
 - Penggunaan AI berikutnya (misalnya loader soal dan `QuizForm`) akan ditambahkan sebagai entri baru.
+
+---
+
+## Penggunaan AI oleh Komang Mahatma Langendria / Atma (5025251151) — Challenge Mode
+
+- **Alat AI:** Antigravity AI coding assistant
+- **Cakupan:** `Features/Challenge/*`, `Content/ChallengeLevels.json`, dan integrasi `btnChallengeMode_Click` di `Forms/MainForm.cs`.
+
+| No | Tanggal | Tujuan | File/bagian terdampak | Peran AI | Verifikasi oleh Atma |
+|----|---------|--------|-----------------------|----------|----------------------|
+| 1 | 2026-11-08 | Menyusun bank soal Challenge Mode (30 soal: 10 Easy, 10 Normal, 10 Hard) | `Content/ChallengeLevels.json` | Menulis 30 soal grammar kelas 7 SMP (pilihan ganda & benar/salah) beserta pembahasan | Struktur JSON dan kunci jawaban dicek; perlu validasi lanjutan saat uji coba pengguna |
+| 2 | 2026-11-08 | Mengimplementasikan domain level, loader, dan pengelola progres level | `GameLevel.cs`, `EasyLevel.cs`, `NormalLevel.cs`, `HardLevel.cs`, `ChallengeContentLoader.cs`, `LevelManager.cs` | Mengimplementasikan enkapsulasi `GameLevel`, polimorfisme `CalculateReward()`, deserialisasi JSON, dan sinkronisasi `ProgressManager` | Kode dibaca dan disesuaikan dengan kontrak `QuizManager` & `ProgressManager` |
+| 3 | 2026-11-08 | Mengimplementasikan tampilan Challenge Mode dan integrasi ke menu utama | `GameForm.Designer.cs`, `GameForm.cs`, `Forms/MainForm.cs` | Membuat 3 tampilan (`pnlLevelSelect`, `pnlGameplay`, `pnlResult`) serta menghubungkan `btnChallengeMode_Click` | Perlu build & uji jalan lengkap di Windows Forms (`dotnet build` / `dotnet run`) |
+

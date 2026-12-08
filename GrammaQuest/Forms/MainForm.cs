@@ -1,3 +1,4 @@
+using GrammaQuest.Features.Challenge;
 using GrammaQuest.Features.Learning;
 using GrammaQuest.Services;
 
@@ -80,7 +81,24 @@ public partial class MainForm : Form
 
     private void btnChallengeMode_Click(object? sender, EventArgs e)
     {
-        // Open GameForm, then call RefreshUIState() after it closes
+        try
+        {
+            IReadOnlyList<GameLevel> levels = ChallengeContentLoader.LoadFromFile();
+            var levelManager = new LevelManager(levels, _quizManager, _progressManager);
+
+            using var gameForm = new GameForm(levelManager, _progressManager);
+            gameForm.ShowDialog(this);
+
+            RefreshUIState();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                $"Unable to open Challenge Mode: {ex.Message}",
+                "Error",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
+        }
     }
 
     private void btnHowToPlay_Click(object? sender, EventArgs e)

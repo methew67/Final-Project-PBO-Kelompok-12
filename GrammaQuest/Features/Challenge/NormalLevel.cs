@@ -4,6 +4,8 @@ namespace GrammaQuest.Features.Challenge;
 
 public sealed class NormalLevel : GameLevel
 {
+    private const int RewardMultiplier = 15;
+
     public NormalLevel(int passingScore, IEnumerable<Question> questions, bool isUnlocked = false)
         : base("Normal", passingScore, questions, isUnlocked)
     {
@@ -11,7 +13,7 @@ public sealed class NormalLevel : GameLevel
 
     public override int CalculateReward(int earnedScore)
     {
-        // TODO: Return reward score for Normal level
-        throw new NotImplementedException();
+        ArgumentOutOfRangeException.ThrowIfNegative(earnedScore);
+        return earnedScore * RewardMultiplier;
     }
 }
