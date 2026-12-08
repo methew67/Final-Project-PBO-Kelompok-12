@@ -2,18 +2,291 @@
   "levels": [
     {
       "name": "Easy",
-      "passingScore": 0,
-      "questions": []
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": "CHL-E-01",
+          "type": "multiple_choice",
+          "text": "My sister ___ to school every morning.",
+          "options": ["walk", "walks", "walked", "walking"],
+          "correct": "walks",
+          "explanation": "Subjek 'My sister' adalah orang ketiga tunggal pada Simple Present Tense, sehingga kata kerja ditambah -s menjadi 'walks'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-02",
+          "type": "multiple_choice",
+          "text": "They ___ football in the school yard every Sunday.",
+          "options": ["play", "plays", "played", "playing"],
+          "correct": "play",
+          "explanation": "Subjek jamak 'They' pada Simple Present Tense memakai kata kerja bentuk dasar (V1) tanpa -s, yaitu 'play'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-03",
+          "type": "true_false",
+          "text": "Kalimat 'He don't like spicy food.' sudah benar secara grammar.",
+          "options": [],
+          "correct": "False",
+          "explanation": "Subjek 'He' memakai kata bantu negatif 'doesn't', bukan 'don't'. Kalimat yang benar adalah 'He doesn't like spicy food.'",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-04",
+          "type": "multiple_choice",
+          "text": "Yesterday, Budi ___ a letter to his grandmother.",
+          "options": ["write", "writes", "wrote", "writing"],
+          "correct": "wrote",
+          "explanation": "Keterangan waktu 'Yesterday' menunjukkan Past Tense, sehingga kata kerja bentuk kedua (V2) dari 'write' adalah 'wrote'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-05",
+          "type": "multiple_choice",
+          "text": "We ___ very happy when our team won the match last week.",
+          "options": ["are", "is", "was", "were"],
+          "correct": "were",
+          "explanation": "Subjek 'We' pada Past Tense menggunakan to be bentuk lampau jamak, yaitu 'were'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-06",
+          "type": "true_false",
+          "text": "Kata kerja bentuk lampau (V2) dari 'visit' adalah 'visited'.",
+          "options": [],
+          "correct": "True",
+          "explanation": "'Visit' adalah kata kerja beraturan (regular verb), sehingga bentuk lampaunya ditambah -ed menjadi 'visited'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-07",
+          "type": "multiple_choice",
+          "text": "Our English class starts ___ 07.30 a.m.",
+          "options": ["in", "on", "at", "by"],
+          "correct": "at",
+          "explanation": "Preposisi 'at' digunakan untuk menyatakan waktu jam yang spesifik, seperti 'at 07.30 a.m.'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-08",
+          "type": "multiple_choice",
+          "text": "My birthday is ___ July.",
+          "options": ["at", "on", "in", "to"],
+          "correct": "in",
+          "explanation": "Preposisi 'in' digunakan sebelum nama bulan tanpa tanggal spesifik, seperti 'in July'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-09",
+          "type": "multiple_choice",
+          "text": "I like apples ___ my brother likes bananas.",
+          "options": ["and", "because", "so", "or"],
+          "correct": "and",
+          "explanation": "Kata hubung 'and' digunakan untuk menggabungkan dua informasi yang setara.",
+          "points": 1
+        },
+        {
+          "id": "CHL-E-10",
+          "type": "true_false",
+          "text": "Kata hubung 'but' digunakan untuk menghubungkan dua ide yang berlawanan.",
+          "options": [],
+          "correct": "True",
+          "explanation": "'But' (tetapi) memang dipakai untuk menyatakan pertentangan antara dua klausa atau ide.",
+          "points": 1
+        }
+      ]
     },
     {
       "name": "Normal",
-      "passingScore": 0,
-      "questions": []
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": "CHL-N-01",
+          "type": "multiple_choice",
+          "text": "___ your father work in a hospital?",
+          "options": ["Do", "Does", "Is", "Are"],
+          "correct": "Does",
+          "explanation": "Subjek 'your father' adalah tunggal (setara 'he') dengan kata kerja aksi 'work', sehingga kalimat tanya memakai 'Does'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-02",
+          "type": "multiple_choice",
+          "text": "The school library ___ at 4 p.m. on Fridays.",
+          "options": ["close", "closes", "closed", "closing"],
+          "correct": "closes",
+          "explanation": "Jadwal rutin memakai Simple Present Tense; subjek tunggal 'The school library' memakai verb + -s ('closes').",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-03",
+          "type": "multiple_choice",
+          "text": "She did not ___ her English homework last night.",
+          "options": ["finish", "finished", "finishes", "finishing"],
+          "correct": "finish",
+          "explanation": "Setelah 'did not' pada kalimat negatif Past Tense, kata kerja harus kembali ke bentuk dasar (V1), yaitu 'finish'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-04",
+          "type": "true_false",
+          "text": "Dalam kalimat tanya Past Tense 'Did you went to Bali?', penggunaan kata kerja 'went' sudah tepat.",
+          "options": [],
+          "correct": "False",
+          "explanation": "Setelah kata bantu 'Did', kata kerja kembali ke bentuk dasar (V1). Kalimat yang benar adalah 'Did you go to Bali?'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-05",
+          "type": "multiple_choice",
+          "text": "Where ___ you go during the school holiday?",
+          "options": ["do", "does", "did", "were"],
+          "correct": "did",
+          "explanation": "Pertanyaan tentang kejadian yang sudah berlalu dengan kata kerja 'go' memakai kata bantu Past Tense 'did'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-06",
+          "type": "multiple_choice",
+          "text": "We usually have a flag ceremony ___ Monday morning.",
+          "options": ["in", "at", "on", "for"],
+          "correct": "on",
+          "explanation": "Jika menyebut hari tertentu (meski diikuti 'morning'), preposisi yang dipakai tetap 'on', yaitu 'on Monday morning'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-07",
+          "type": "multiple_choice",
+          "text": "The bank is located ___ the post office and the hospital.",
+          "options": ["between", "among", "on", "at"],
+          "correct": "between",
+          "explanation": "Preposisi 'between' digunakan untuk menyatakan posisi di antara dua tempat atau benda.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-08",
+          "type": "true_false",
+          "text": "Preposisi 'on' digunakan untuk menyebut hari dan tanggal tertentu, seperti 'on Monday' atau 'on August 17th'.",
+          "options": [],
+          "correct": "True",
+          "explanation": "'On' dipakai untuk hari dan tanggal spesifik, sedangkan 'in' untuk bulan/tahun dan 'at' untuk jam.",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-09",
+          "type": "multiple_choice",
+          "text": "Rina brought an umbrella ___ it was raining heavily.",
+          "options": ["but", "so", "because", "or"],
+          "correct": "because",
+          "explanation": "'Because' digunakan untuk memperkenalkan alasan (hujan deras adalah alasan Rina membawa payung).",
+          "points": 1
+        },
+        {
+          "id": "CHL-N-10",
+          "type": "multiple_choice",
+          "text": "It was very hot in the classroom, ___ we turned on the fan.",
+          "options": ["because", "so", "but", "although"],
+          "correct": "so",
+          "explanation": "'So' digunakan untuk menyatakan akibat atau hasil dari kondisi sebelumnya.",
+          "points": 1
+        }
+      ]
     },
     {
       "name": "Hard",
-      "passingScore": 0,
-      "questions": []
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": "CHL-H-01",
+          "type": "multiple_choice",
+          "text": "Every student in Grade 7 ___ to wear a clean uniform on Monday.",
+          "options": ["have", "has", "having", "had"],
+          "correct": "has",
+          "explanation": "Frasa 'Every student' dianggap subjek tunggal, sehingga pada Simple Present Tense memakai 'has'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-02",
+          "type": "true_false",
+          "text": "Pada kalimat 'Water boils at 100 degrees Celsius.', Simple Present Tense digunakan untuk menyatakan fakta umum.",
+          "options": [],
+          "correct": "True",
+          "explanation": "Simple Present Tense digunakan tidak hanya untuk kebiasaan, tetapi juga fakta ilmiah dan kebenaran umum.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-03",
+          "type": "multiple_choice",
+          "text": "Two days ago, my family ___ to Surabaya and ___ my grandparents.",
+          "options": ["go - visit", "went - visited", "goes - visits", "going - visiting"],
+          "correct": "went - visited",
+          "explanation": "'Two days ago' menandakan Past Tense, jadi kedua kata kerja memakai V2: 'went' (irregular) dan 'visited' (regular).",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-04",
+          "type": "multiple_choice",
+          "text": "Why ___ Rani absent from English class yesterday?",
+          "options": ["did", "does", "was", "were"],
+          "correct": "was",
+          "explanation": "'Absent' adalah kata sifat (adjective), bukan kata kerja aksi, jadi kalimat tanya Past Tense untuk subjek 'Rani' memakai to be 'was'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-05",
+          "type": "true_false",
+          "text": "Kalimat 'They didn't saw the announcement on the board.' adalah bentuk negatif Past Tense yang benar.",
+          "options": [],
+          "correct": "False",
+          "explanation": "Setelah 'didn't', kata kerja harus kembali ke bentuk V1 ('see'). Kalimat yang benar adalah 'They didn't see the announcement on the board.'",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-06",
+          "type": "multiple_choice",
+          "text": "Our class will visit the museum ___ the afternoon, right ___ lunch.",
+          "options": ["in - after", "on - before", "at - during", "in - on"],
+          "correct": "in - after",
+          "explanation": "Bagian hari memakai 'in the afternoon', dan 'after lunch' berarti tepat setelah makan siang.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-07",
+          "type": "multiple_choice",
+          "text": "Do not step ___ the wet floor; please wait until it dries.",
+          "options": ["at", "on", "between", "since"],
+          "correct": "on",
+          "explanation": "Preposisi 'on' digunakan untuk permukaan benda, seperti 'on the wet floor'.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-08",
+          "type": "multiple_choice",
+          "text": "___ he felt tired after practice, he still finished his English homework.",
+          "options": ["Although", "Because", "So", "And"],
+          "correct": "Although",
+          "explanation": "'Although' (meskipun) menghubungkan dua ide yang berlawanan: merasa lelah tetapi tetap menyelesaikan tugas.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-09",
+          "type": "multiple_choice",
+          "text": "You can submit your assignment today, ___ you can send it tomorrow morning before 8 a.m.",
+          "options": ["because", "but", "or", "so"],
+          "correct": "or",
+          "explanation": "Kata hubung 'or' (atau) dipakai untuk menyajikan dua pilihan yang dapat dipilih.",
+          "points": 1
+        },
+        {
+          "id": "CHL-H-10",
+          "type": "true_false",
+          "text": "Kata hubung 'so' diikuti oleh alasan (sebab), sedangkan 'because' diikuti oleh akibat.",
+          "options": [],
+          "correct": "False",
+          "explanation": "Kebalikannya: 'because' diikuti oleh alasan/sebab, sedangkan 'so' diikuti oleh akibat/hasil.",
+          "points": 1
+        }
+      ]
     }
   ]
 }

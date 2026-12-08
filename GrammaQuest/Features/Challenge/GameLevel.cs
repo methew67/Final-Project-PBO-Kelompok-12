@@ -11,28 +11,43 @@ public abstract class GameLevel
 
     protected GameLevel(string name, int passingScore, IEnumerable<Question> questions, bool isUnlocked = false)
     {
-        Name = name;
+        if (string.IsNullOrWhiteSpace(name))
+            throw new ArgumentException("Level name cannot be empty.", nameof(name));
+
+        if (passingScore < 0)
+            throw new ArgumentOutOfRangeException(nameof(passingScore), "Passing score cannot be negative.");
+
+        ArgumentNullException.ThrowIfNull(questions);
+
+        var questionList = questions.ToList();
+        if (questionList.Count == 0)
+            throw new ArgumentException("A level must contain at least one question.", nameof(questions));
+
+        if (questionList.Any(q => q is null))
+            throw new ArgumentException("A level cannot contain null questions.", nameof(questions));
+
+        Name = name.Trim();
         PassingScore = passingScore;
-        Questions = questions.ToList().AsReadOnly();
+        Questions = questionList.AsReadOnly();
         IsUnlocked = isUnlocked;
     }
 
     public void Unlock()
     {
-        // TODO: Mark level as unlocked
-        throw new NotImplementedException();
+        IsUnlocked = true;
     }
 
     public bool IsPassed(int score)
     {
-        // TODO: Check if score meets PassingScore
-        throw new NotImplementedException();
+        return score >= PassingScore;
     }
 
     public virtual void StartLevel()
     {
-        // TODO: Validate unlock state and prepare level
-        throw new NotImplementedException();
+        if (!IsUnlocked)
+        {
+            throw new InvalidOperationException($"Level '{Name}' is currently locked.");
+        }
     }
 
     public abstract int CalculateReward(int earnedScore);
