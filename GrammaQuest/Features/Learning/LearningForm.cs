@@ -8,6 +8,8 @@ public class LearningForm : Form
     private readonly QuizManager quizManager;
 
     private readonly ListBox lstTopics = new();
+    private readonly TableLayoutPanel rightPanel = new();
+    private readonly Panel pnlExamples = new();
     private readonly Label lblTitle = new();
     private readonly Label lblDescription = new();
     private readonly Label lblPattern = new();
@@ -69,37 +71,45 @@ public class LearningForm : Form
         lstTopics.IntegralHeight = false;
         root.Controls.Add(lstTopics, 0, 0);
 
-        // Kanan: judul, penjelasan, pola, contoh, tombol
-        var right = new TableLayoutPanel
-        {
-            Dock = DockStyle.Fill,
-            ColumnCount = 1,
-            RowCount = 5,
-            Padding = new Padding(16, 0, 0, 0)
-        };
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 10));
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 25));
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 35));
-        right.RowStyles.Add(new RowStyle(SizeType.Percent, 15));
+        // Kanan: tinggi judul, deskripsi, pola, dan tombol mengikuti isi (AutoSize);
+        // contoh mengisi sisa ruang dan bisa di-scroll bila layar sempit.
+        rightPanel.Dock = DockStyle.Fill;
+        rightPanel.ColumnCount = 1;
+        rightPanel.RowCount = 5;
+        rightPanel.Padding = new Padding(16, 0, 0, 0);
+        rightPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        rightPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));      // judul
+        rightPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));      // deskripsi
+        rightPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));      // pola kalimat
+        rightPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 100));  // contoh
+        rightPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));      // tombol
 
+        lblTitle.AutoSize = true;
         lblTitle.Dock = DockStyle.Fill;
         lblTitle.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-        lblTitle.TextAlign = ContentAlignment.MiddleLeft;
+        lblTitle.Padding = new Padding(0, 0, 0, 8);
 
+        lblDescription.AutoSize = true;
         lblDescription.Dock = DockStyle.Fill;
+        lblDescription.Margin = new Padding(0, 0, 0, 12);
 
+        lblPattern.AutoSize = true;
         lblPattern.Dock = DockStyle.Fill;
         lblPattern.BackColor = Color.LightGoldenrodYellow;
-        lblPattern.TextAlign = ContentAlignment.MiddleLeft;
         lblPattern.Padding = new Padding(8);
+        lblPattern.Margin = new Padding(0, 0, 0, 12);
 
-        lblExamples.Dock = DockStyle.Fill;
+        lblExamples.AutoSize = true;
+        lblExamples.Location = new Point(0, 0);
+        pnlExamples.Dock = DockStyle.Fill;
+        pnlExamples.AutoScroll = true;
+        pnlExamples.Controls.Add(lblExamples);
 
         var buttons = new FlowLayoutPanel
         {
             Dock = DockStyle.Fill,
-            FlowDirection = FlowDirection.RightToLeft
+            FlowDirection = FlowDirection.RightToLeft,
+            AutoSize = true
         };
         btnStartQuiz.Text = "Mulai Kuis Materi ▶";
         btnStartQuiz.AutoSize = true;
@@ -108,14 +118,29 @@ public class LearningForm : Form
         buttons.Controls.Add(btnStartQuiz);
         buttons.Controls.Add(btnBack);
 
-        right.Controls.Add(lblTitle, 0, 0);
-        right.Controls.Add(lblDescription, 0, 1);
-        right.Controls.Add(lblPattern, 0, 2);
-        right.Controls.Add(lblExamples, 0, 3);
-        right.Controls.Add(buttons, 0, 4);
+        rightPanel.Controls.Add(lblTitle, 0, 0);
+        rightPanel.Controls.Add(lblDescription, 0, 1);
+        rightPanel.Controls.Add(lblPattern, 0, 2);
+        rightPanel.Controls.Add(pnlExamples, 0, 3);
+        rightPanel.Controls.Add(buttons, 0, 4);
 
-        root.Controls.Add(right, 1, 0);
+        // Teks dibungkus sesuai lebar panel; tinggi dihitung ulang otomatis
+        rightPanel.SizeChanged += (_, _) => UpdateWrapWidths();
+        pnlExamples.SizeChanged += (_, _) => UpdateWrapWidths();
+
+        root.Controls.Add(rightPanel, 1, 0);
         Controls.Add(root);
+    }
+
+    private void UpdateWrapWidths()
+    {
+        int available = Math.Max(200, rightPanel.ClientSize.Width - rightPanel.Padding.Horizontal);
+        lblTitle.MaximumSize = new Size(available, 0);
+        lblDescription.MaximumSize = new Size(available, 0);
+        lblPattern.MaximumSize = new Size(available, 0);
+
+        int examplesWidth = Math.Max(200, pnlExamples.ClientSize.Width - SystemInformation.VerticalScrollBarWidth);
+        lblExamples.MaximumSize = new Size(examplesWidth, 0);
     }
 
     private void ShowSelectedMaterial()
@@ -124,7 +149,7 @@ public class LearningForm : Form
 
         lblTitle.Text = m.Title;
         lblDescription.Text = m.Description;
-        lblPattern.Text = "Pola kalimat: " + m.Pattern;
+        lblPattern.Text = "Pola kalimat:\n" + m.Pattern;
         lblExamples.Text = "Contoh:\n" + string.Join("\n", m.Examples.Select(e => "• " + e));
     }
 
