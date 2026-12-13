@@ -1,9 +1,13 @@
 # AI-LOG: Penggunaan AI pada Proyek GrammaQuest (Kelompok 12)
+
+Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** untuk bagian **Learning Mode** (`Features/Learning/*`, `Content/GrammarTopics.json`, `Content/GrammarQuiz.json`) selama Pos M2 sampai Pos M3. Anggota lain mencatat penggunaan AI mereka sendiri.
+
 - **Alat AI:** Claude (Anthropic), lewat antarmuka chat
-- **Periode:** 29 November 2026 sampai 8 Desember 2026
+- **Periode:** 29 November 2026 sampai 13 Desember 2026
 - **Prinsip:** kode dan isi dari AI dibaca, dijalankan, dan dipahami sebelum dipakai. Bagian bertanda `[isi]` diisi sendiri oleh Matthew berdasarkan yang benar-benar dilakukan.
 - **Yang tidak dibuat AI:** wawancara, persona, dan temuan pengguna (Lampiran 2 proposal) berasal dari wawancara nyata.
 - **Catatan tanggal:** tanggal diambil dari riwayat commit dan urutan pengerjaan. Tanda `*` berarti perkiraan, cocokkan dengan `git log`.
+- **Cakupan:** log ini hanya mencatat penggunaan AI yang dilakukan lewat percakapan ini. Penggunaan AI lain (jika ada) harus ditambahkan sendiri.
 
 ## Ringkasan
 
@@ -12,7 +16,7 @@
 | 1 | 29 Nov 2026 | Membagi tugas Pos M2 ke anggota | Tidak ada file kode (pesan koordinasi ke grup) | Menyusun daftar tugas per anggota, kontrak antarmodul, dan draft pesan | Dicocokkan dengan tabel pembagian tugas di proposal |
 | 2 | 29 Nov 2026 | Model, loader, isi materi, dan tampilan awal Learning Mode | `LearningMaterial.cs`, `GrammarTopicLoader.cs`, `GrammarTopics.json`, `LearningForm.cs` | Menulis kode awal dan draft isi 4 materi | Dijalankan (`dotnet run`), keempat materi tampil benar |
 | 3 | 29 Nov 2026 | Bantuan Git awal | Tidak ada file kode | Menjelaskan langkah branch, publish, dan Pull Request lewat Source Control VS Code | Dijalankan sendiri, hasil dicek di GitHub |
-| 4 | 29 Nov 2026 | Bank soal kuis (120 soal, 30 per materi) | `Content/GrammarQuiz.json` | Menulis draft soal, opsi, kunci jawaban, tingkat kesulitan, dan penjelasan | Struktur divalidasi otomatis (ID unik, kunci ada di opsi); isi soal lihat bagian 13 |
+| 4 | 29 Nov 2026 | Bank soal kuis (120 soal, 30 per materi) | `Content/GrammarQuiz.json` | Menulis draft soal, opsi, kunci jawaban, tingkat kesulitan, dan penjelasan | Struktur divalidasi otomatis (ID unik, kunci ada di opsi); isi soal lihat "Status verifikasi" |
 | 5 | 30 Nov 2026* | Ringkasan update untuk presentasi ke dosen dan draft awal AI-LOG | Tidak ada file kode | Menyusun rangkuman bagian Matthew dan template log | Diperiksa agar sesuai kondisi repo |
 | 6 | 4 Des 2026 | Menggabungkan kode anggota lain dan memperbaiki masalah Git | `GrammaQuest.csproj`, penghapusan file duplikat `LearningMaterial` | Memandu merge `origin/main`, penyelesaian konflik `.csproj`, dan pembersihan file kembar | Build sukses, daftar Changes bersih, hasil dicek di GitHub |
 | 7 | 4 Des 2026 | Menyambungkan bank soal ke materi | `Features/Learning/QuizBankLoader.cs`, `LearningMaterial.cs` | Menulis loader JSON yang mengubah data menjadi `MultipleChoiceQuestion` dan `TrueFalseQuestion`, serta `AttachQuiz()` | Dibuat setelah membaca kode `Question`, `Quiz`, dan `QuizManager` milik Fateh; dites tiap materi menampilkan 30 soal |
@@ -20,8 +24,12 @@
 | 9 | 4 Des 2026 | Perencanaan tugas Pos M3 | Tidak ada file kode | Menyusun daftar pekerjaan dan prioritas dari timeline proposal | Dicocokkan dengan tabel timeline dan K1-K7 di proposal |
 | 10 | 8 Des 2026 | Memeriksa kecocokan kode Zidan dengan bagian Learning | Tidak ada file kode (membaca diff `MainForm`, `ProgressManager`, `JsonStorage`) | Menganalisis diff dan menyusun skenario tes (progres, penyimpanan, file rusak) | Skenario dijalankan: Learning Mode terbuka, progres naik dan tersimpan, file rusak tidak membuat crash |
 | 11 | 8 Des 2026 | Paket rilis pertama (v0.1) | Folder `publish` (tidak masuk Git, ada di `.gitignore`) | Memberi perintah `dotnet publish` dan panduan pengecekan dan pembagian | Paket dijalankan lewat `GrammaQuest.exe` |
-| 12 | 8 Des 2026 | Memperbarui deskripsi materi agar sesuai cakupan soal | `Content/GrammarTopics.json` | Menyusun ulang deskripsi, pola, dan contoh (bentuk negatif/tanya, `did/didn't`, `was/were`, preposisi tempat) | [isi: sudah dicocokkan dengan buku teks atau belum] |
-| 13 | 8 Des 2026 | Pembaruan AI-LOG ini | `AI-LOG.md` | Menyusun ulang log dengan tanggal dan entri M2 sampai M3 | Diperiksa dan dilengkapi oleh Matthew |
+| 12 | 8 Des 2026 | Memperbarui deskripsi materi agar sesuai cakupan soal | `Content/GrammarTopics.json` | Menyusun ulang deskripsi, pola, dan contoh (bentuk negatif/tanya, `did/didn't`, `was/were`, preposisi tempat) | Ditampilkan di aplikasi; pencocokan dengan buku teks lihat "Status verifikasi" |
+| 13 | 8 Des 2026 | Memahami alur penghitungan skor, penyimpanan, dan pemetaan K1-K7 ke bagian Learning | Tidak ada file kode | Menjelaskan alur `CheckAnswer`, `Quiz.EvaluateAnswers`, `QuizManager`, `ProgressManager`, serta batas tanggung jawab tiap anggota | Dicocokkan dengan kode di repo [isi: sudah dibaca ulang] |
+| 14 | 8 Des 2026 | Perbaikan awal kotak pola yang terpotong | `LearningForm.cs` (saran perubahan layout) | Menyarankan tinggi kotak pola menyesuaikan isi | Temuan berasal dari pengujian sendiri (screenshot); perbaikan belum tuntas, lihat entri 16 |
+| 15 | 8-13 Des 2026* | Pertanyaan tentang sumber isi, abstract class/interface, dan daftar perbaikan | Tidak ada file kode | Menjelaskan bahwa materi dan soal ditulis AI (belum bersumber dari buku), memetakan abstract class dan interface proyek, dan menyusun daftar perbaikan | Dicocokkan dengan kode di repo [isi: sudah dicek di repo] |
+| 16 | 13 Des 2026 | Perbaikan layout Learning Mode: deskripsi dan pola terpotong | `Features/Learning/LearningForm.cs` | Menulis ulang layout agar tinggi judul, deskripsi, dan pola mengikuti isi, dan contoh dapat di-scroll | Ditemukan dari tes ulang (Simple Present dan Past Tense); [isi: hasil tes setelah perbaikan] |
+| 17 | 13 Des 2026 | Pembaruan AI-LOG ini | `AI-LOG.md` | Menambahkan entri 13-17 dan merapikan numerasi | Diperiksa dan dilengkapi oleh Matthew |
 
 ## Detail
 
@@ -76,11 +84,38 @@
   - Past Tense: `did/didn't + V1`, `was/were`, dan `y → ied`.
   - Preposition: `at/on/in` untuk waktu, tanggal, dan tempat, serta `under`, `between`, `next to`, `in front of`.
   - Sentence Connection: `and`, `but`, `because`, `so`, dan aturan tidak memakai `because` dan `so` bersamaan.
-- **Verifikasi:** [isi: sumber dan halaman buku teks yang dipakai untuk mengecek]
+- **Verifikasi:** lihat "Status verifikasi" di bawah.
 
-### 13. Verifikasi isi soal dan materi
-- [isi: tanggal dan hasil pencocokan 120 soal dengan buku "English for Nusantara" kelas VII]
-- [isi: jumlah dan ID soal yang diperbaiki atau dibuang]
+### 13. Alur penghitungan skor dan pemetaan K1-K7 (8 Des)
+- **Isi penjelasan AI:**
+  - Jawaban dicatat di `QuizForm`, diperiksa oleh `CheckAnswer` (kelas `Question`, milik Fateh), lalu dihitung resmi oleh `Quiz.EvaluateAnswers` dan `QuizManager.CompleteQuiz`.
+  - Progres (materi selesai, level terbuka) tersimpan di `progres.json` lewat `ProgressManager` dan `JsonStorage` (milik Zidan).
+  - Skor dan jumlah benar/salah per kuis tidak disimpan permanen; hanya tampil di layar hasil.
+- **Pemetaan K1-K7 ke bagian Learning:** K1 (`LearningMaterial`), K2 (komposisi materi-`Quiz`), K3 (`QuizBankLoader` dan pemanggilan `CheckAnswer`), K4 (DI `QuizManager` lewat constructor), K5 (exception di loader dan constructor berantai `this()` di `LearningForm`), K6 (event `QuizCompleted` dipicu `QuizManager` dan ditangkap `ProgressManager`), K7 (form hanya menampilkan).
+- **Keterbatasan yang diakui:** `QuizForm` memakai `switch` tipe soal di `BuildOptions` (bukan polimorfisme murni), batas lulus 70% ditulis di `QuizForm` dan `ProgressManager`, dan event `LearningForm.QuizRequested` belum punya pelanggan.
+- **Pemahaman:** [isi: jelaskan alur penghitungan skor dengan kata sendiri]
+
+### 14. Perbaikan awal kotak pola (8 Des)
+- **Temuan (pengujian sendiri):** pola kalimat Simple Present dan Past Tense terpotong di kotak pola.
+- **Saran AI:** ubah tinggi kotak pola menjadi menyesuaikan isi (`AutoSize`). Perbaikan ini belum menuntaskan masalah, karena deskripsi juga ikut terpotong (lihat entri 16).
+
+### 15. Sumber isi, abstract class/interface, dan daftar perbaikan (8-13 Des*)
+- **Sumber isi:** AI menegaskan bahwa materi dan 120 soal ditulis oleh AI, tidak disalin dari buku. Kesesuaian dengan buku "English for Nusantara" kelas VII dan validasi guru masih menjadi tugas Matthew.
+- **Abstract class dan interface proyek:** `Question` (abstract, Fateh), `IStorage` (interface, Zidan), dan `GameLevel` (abstract, Komang). Bagian Learning hanya memakai abstraksi tersebut.
+- **Daftar perbaikan:** pembaruan deskripsi, `AI-LOG.md`, validasi isi, tampilan 1366×768, dan koordinasi Challenge Mode.
+
+### 16. Perbaikan layout Learning Mode (13 Des)
+- **Temuan (tes ulang):** pola kalimat 3 baris terpotong pada Simple Present dan Past Tense, dan deskripsi Past Tense terpotong (bagian "were (we, you, they)" tidak terlihat).
+- **Penyebab:** tinggi kotak ditetapkan dengan persentase tetap, bukan mengikuti panjang teks.
+- **Perbaikan:** `LearningForm.cs` ditulis ulang; judul, deskripsi, pola, dan tombol memakai tinggi `AutoSize`, teks dibungkus sesuai lebar jendela, dan area contoh dapat di-scroll.
+- **Hasil tes setelah perbaikan:** [isi: keempat materi tampil penuh atau belum]
+
+### 17. Pembaruan AI-LOG (13 Des)
+- Menambahkan entri 13-17, memperbarui periode, dan merapikan numerasi.
+
+## Status verifikasi isi soal dan materi (belum selesai)
+- [isi: tanggal dan hasil pencocokan 4 materi dan 120 soal dengan buku "English for Nusantara" kelas VII, beserta halaman yang dipakai]
+- [isi: ID soal yang diperbaiki atau dibuang, termasuk soal yang ambigu]
 - [isi: apakah sudah divalidasi guru, tanggalnya, dan hasilnya]
 
 ## Catatan jujur
