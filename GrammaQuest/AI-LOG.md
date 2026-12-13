@@ -29,7 +29,8 @@ Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** un
 | 14 | 8 Des 2026 | Perbaikan awal kotak pola yang terpotong | `LearningForm.cs` (saran perubahan layout) | Menyarankan tinggi kotak pola menyesuaikan isi | Temuan berasal dari pengujian sendiri (screenshot); perbaikan belum tuntas, lihat entri 16 |
 | 15 | 8-13 Des 2026* | Pertanyaan tentang sumber isi, abstract class/interface, dan daftar perbaikan | Tidak ada file kode | Menjelaskan bahwa materi dan soal ditulis AI (belum bersumber dari buku), memetakan abstract class dan interface proyek, dan menyusun daftar perbaikan | Dicocokkan dengan kode di repo [isi: sudah dicek di repo] |
 | 16 | 13 Des 2026 | Perbaikan layout Learning Mode: deskripsi dan pola terpotong | `Features/Learning/LearningForm.cs` | Menulis ulang layout agar tinggi judul, deskripsi, dan pola mengikuti isi, dan contoh dapat di-scroll | Ditemukan dari tes ulang (Simple Present dan Past Tense); [isi: hasil tes setelah perbaikan] |
-| 17 | 13 Des 2026 | Pembaruan AI-LOG ini | `AI-LOG.md` | Menambahkan entri 13-17 dan merapikan numerasi | Diperiksa dan dilengkapi oleh Matthew |
+| 17 | 13 Des 2026 | Pembaruan AI-LOG ini | `AI-LOG.md` | Menambahkan entri 13-18 dan merapikan numerasi | Diperiksa dan dilengkapi oleh Matthew |
+| 18 | 13 Des 2026 | Mencocokkan materi dengan buku "English for Nusantara" kelas VII dan menyesuaikan materi | Tidak ada kode; `Content/GrammarTopics.json` | Membaca teks buku (daftar isi, Scope and Sequence, bagian Language Focus), membandingkan dengan 4 materi, dan menambah irisan dengan buku pada Preposition dan Sentence Connection | [isi: tanggal Matthew mengecek sendiri halaman buku] |
 
 ## Detail
 
@@ -111,10 +112,21 @@ Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** un
 - **Hasil tes setelah perbaikan:** [isi: keempat materi tampil penuh atau belum]
 
 ### 17. Pembaruan AI-LOG (13 Des)
-- Menambahkan entri 13-17, memperbarui periode, dan merapikan numerasi.
+- Menambahkan entri 13-18, memperbarui periode, dan merapikan numerasi.
+
+### 18. Pencocokan materi dengan buku teks (13 Des)
+- **Yang dilakukan AI:** membaca teks buku "English for Nusantara" untuk SMP/MTs Kelas VII (Kemendikbudristek, 2022) lewat pencarian teks, terutama daftar isi, "Scope and Sequence" (hlm. xvi-xxxi), dan bagian "Language Focus". Pencarian berbasis teks, jadi bagian yang terlewat mungkin ada.
+- **Temuan:**
+  - Preposition: sesuai (Chapter 0: in/on untuk tanggal; Chapter 3: in, on, under, next to, behind, in front of, above; Chapter 4: at untuk jam; Chapter 5: beside, between, behind, in front of, across from).
+  - Simple Present: sesuai sebagian (kegiatan rutin dengan waktu dan tempat, bentuk verb mengikuti subjek, pertanyaan do/does dalam dialog). Aturan -es dan y → ies tidak dijelaskan eksplisit, hanya muncul lewat contoh kata.
+  - Past Tense: tidak terdapat di buku ini (kata "past" hanya muncul pada "half past three").
+  - Sentence Connection: berbeda cakupan. "Conjunction" di buku berarti penanda urutan (first, second, next, then, finally); and/but/because/so tidak diajarkan sebagai poin materi.
+- **Tindak lanjut:** `GrammarTopics.json` ditambah `above`, `beside`, `across from` (Preposition) serta `first, then, next, finally` (Sentence Connection). Isi 120 soal tidak diubah.
+- **Pemahaman:** [isi: tuliskan alasan Past Tense dipertahankan walau tidak ada di buku, misalnya kebutuhan narasumber N1]
 
 ## Status verifikasi isi soal dan materi (belum selesai)
-- [isi: tanggal dan hasil pencocokan 4 materi dan 120 soal dengan buku "English for Nusantara" kelas VII, beserta halaman yang dipakai]
+- **Pencocokan dengan buku "English for Nusantara" kelas VII:** hasil pembacaan teks buku ada di entri 18. Ringkasnya: Preposition sesuai, Simple Present sesuai sebagian, Past Tense tidak ada di buku (ditambahkan atas kebutuhan narasumber N1, disusun dengan bantuan AI), dan Sentence Connection (and, but, because, so) berbeda dengan "conjunction" di buku (first, second, next, then, finally).
+- [isi: tanggal Matthew membuka buku sendiri dan halaman yang dipakai untuk mengecek]
 - [isi: ID soal yang diperbaiki atau dibuang, termasuk soal yang ambigu]
 - [isi: apakah sudah divalidasi guru, tanggalnya, dan hasilnya]
 
