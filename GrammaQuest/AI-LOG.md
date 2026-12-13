@@ -62,3 +62,16 @@ penggunaan AI oleh **Matthew Adrian Putra (5025251252)** untuk bagian **Learning
 | 2 | 2026-11-08 | Mengimplementasikan domain level, loader, dan pengelola progres level | `GameLevel.cs`, `EasyLevel.cs`, `NormalLevel.cs`, `HardLevel.cs`, `ChallengeContentLoader.cs`, `LevelManager.cs` | Mengimplementasikan enkapsulasi `GameLevel`, polimorfisme `CalculateReward()`, deserialisasi JSON, dan sinkronisasi `ProgressManager` | Kode dibaca dan disesuaikan dengan kontrak `QuizManager` & `ProgressManager` |
 | 3 | 2026-11-08 | Mengimplementasikan tampilan Challenge Mode dan integrasi ke menu utama | `GameForm.Designer.cs`, `GameForm.cs`, `Forms/MainForm.cs` | Membuat 3 tampilan (`pnlLevelSelect`, `pnlGameplay`, `pnlResult`) serta menghubungkan `btnChallengeMode_Click` | Perlu build & uji jalan lengkap di Windows Forms (`dotnet build` / `dotnet run`) |
 
+
+---
+
+## Penggunaan AI oleh Moh Zidan Ilmi Alwi / Zidan (5025251116) — Persistence of Progress and Integration
+
+- **Alat AI:** Gemini 
+- **Cakupan:** `MainForm.Designer.cs`, `JsonStorage.cs`
+
+| No | Tanggal | Tujuan | File/bagian terdampak | Peran AI | Verifikasi oleh Zidan |
+|----|---------|--------|-----------------------|----------|-----------------------|
+| 1 | 2026-11-29 | Merancang desain tampilan awal untuk main form | `Forms/MainForm.Designer.cs` | Menulis skeleton dan mencari cara yang diperlukan untuk membuat tampilan yang diinginkan | Tampilan form sudah sesuai keinginan |
+| 2 | 2026-11-29 | Mencari tahu cara mengakses file json serta melakukan write/read | `Infrastructure/JsonStorage.cs` di method `Save()` dan `Load()` | Menulis kode untuk read dan write ke file json | Melakukan testing untuk load dan save |
+| 3 | 2026-12-1 | Mencari tahu konsep class subscribe dan mekanismenya | `Services/ProgressStorage` | Memberikan penjelasan dan contoh kode dari kasus ada | Menulis kode sendiri, memverifikasi dengan AI dan testing |
