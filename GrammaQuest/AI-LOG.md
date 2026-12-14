@@ -149,3 +149,31 @@ Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** un
 ### Ringkasan
 
 ChatGPT digunakan sebagai referensi dalam merancang struktur Core Domain dan Assessment Engine, memahami hubungan antarkelas, serta membantu proses debugging dan perbaikan kode GrammaQuest.
+
+---
+
+## Penggunaan AI oleh Komang Mahatma Langendria / Atma (5025251151) — Challenge Mode
+
+- **Alat AI:** Antigravity AI coding assistant
+- **Cakupan:** `Features/Challenge/*`, `Content/ChallengeLevels.json`, dan integrasi `btnChallengeMode_Click` di `Forms/MainForm.cs`.
+
+| No | Tanggal | Tujuan | File/bagian terdampak | Peran AI | Verifikasi oleh Atma |
+|----|---------|--------|-----------------------|----------|----------------------|
+| 1 | 2026-11-08 | Menyusun bank soal Challenge Mode (30 soal: 10 Easy, 10 Normal, 10 Hard) | `Content/ChallengeLevels.json` | Menulis 30 soal grammar kelas 7 SMP (pilihan ganda & benar/salah) beserta pembahasan | Struktur JSON dan kunci jawaban dicek; perlu validasi lanjutan saat uji coba pengguna |
+| 2 | 2026-11-08 | Mengimplementasikan domain level, loader, dan pengelola progres level | `GameLevel.cs`, `EasyLevel.cs`, `NormalLevel.cs`, `HardLevel.cs`, `ChallengeContentLoader.cs`, `LevelManager.cs` | Mengimplementasikan enkapsulasi `GameLevel`, polimorfisme `CalculateReward()`, deserialisasi JSON, dan sinkronisasi `ProgressManager` | Kode dibaca dan disesuaikan dengan kontrak `QuizManager` & `ProgressManager` |
+| 3 | 2026-11-08 | Mengimplementasikan tampilan Challenge Mode dan integrasi ke menu utama | `GameForm.Designer.cs`, `GameForm.cs`, `Forms/MainForm.cs` | Membuat 3 tampilan (`pnlLevelSelect`, `pnlGameplay`, `pnlResult`) serta menghubungkan `btnChallengeMode_Click` | Perlu build & uji jalan lengkap di Windows Forms (`dotnet build` / `dotnet run`) |
+| 4 | 2026-12-14 | Menyelaraskan soal Challenge Mode dengan buku materi kelas VII dan materi Learning Mode | `Content/ChallengeLevels.json` | Mengaudit 30 soal terhadap `Bahasa-Inggris-BS-KLS-VII.md` dan `GrammarTopics.json`/`GrammarQuiz.json`, lalu mengganti soal `CHL-H-06`, `CHL-H-07` (opsi), `CHL-H-08`, dan `CHL-H-09` agar hanya menguji materi yang ada di Learning Mode & konteks buku | Validasi struktur JSON (`Easy`/`Normal`/`Hard` masing-masing 10 soal) dan `dotnet build GrammaQuest.csproj` berhasil tanpa error |
+
+
+---
+
+## Penggunaan AI oleh Moh Zidan Ilmi Alwi / Zidan (5025251116) — Persistence of Progress and Integration
+
+- **Alat AI:** Gemini 
+- **Cakupan:** `MainForm.Designer.cs`, `JsonStorage.cs`
+
+| No | Tanggal | Tujuan | File/bagian terdampak | Peran AI | Verifikasi oleh Zidan |
+|----|---------|--------|-----------------------|----------|-----------------------|
+| 1 | 2026-11-29 | Merancang desain tampilan awal untuk main form | `Forms/MainForm.Designer.cs` | Menulis skeleton dan mencari cara yang diperlukan untuk membuat tampilan yang diinginkan | Tampilan form sudah sesuai keinginan |
+| 2 | 2026-11-29 | Mencari tahu cara mengakses file json serta melakukan write/read | `Infrastructure/JsonStorage.cs` di method `Save()` dan `Load()` | Menulis kode untuk read dan write ke file json | Melakukan testing untuk load dan save |
+| 3 | 2026-12-1 | Mencari tahu konsep class subscribe dan mekanismenya | `Services/ProgressStorage` | Memberikan penjelasan dan contoh kode dari kasus ada | Menulis kode sendiri, memverifikasi dengan AI dan testing |
