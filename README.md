@@ -88,6 +88,8 @@ Halaman Challenge Mode menampilkan tiga level permainan beserta status level, ba
 
 <img width="1912" height="1132" alt="image" src="https://github.com/user-attachments/assets/aafed327-cb64-4520-95a1-eb2be6328439" />
 
+<img width="1600" height="950" alt="image" src="https://github.com/user-attachments/assets/c7562d4f-f495-4c7b-b0c6-466eb6fb5898" />
+
 
 ## Teknologi yang Digunakan
 
