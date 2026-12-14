@@ -61,31 +61,33 @@ Data progres disimpan secara lokal dalam format JSON pada folder Application Dat
 
 Halaman utama menyediakan akses ke Learning Mode, Challenge Mode, petunjuk penggunaan, dan informasi progres pengguna.
 
-![Main Menu](docs/images/01-main-menu.webp)
+<img width="1903" height="1200" alt="image" src="https://github.com/user-attachments/assets/4c792f3f-197b-434b-bed0-8be6274eb9c6" />
+
 
 ### Learning Mode
 
 Pengguna dapat memilih salah satu dari empat materi dan membaca penjelasan, pola kalimat, serta contoh penggunaannya.
 
-![Learning Mode](docs/images/02-learning-mode.webp)
+<img width="1102" height="688" alt="image" src="https://github.com/user-attachments/assets/2beb14a2-8c2b-490b-8e14-e3a6c025939c" />
 
 ### How to Play
 
 Petunjuk penggunaan menjelaskan tahapan belajar, syarat penyelesaian kuis, dan mekanisme pembukaan level.
 
-![How to Play](docs/images/03-how-to-play.webp)
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/a0b45fe6-ab8e-402d-94bf-4c1d0d64468b" />
 
 ### Quiz
 
 Kuis menampilkan soal, pilihan jawaban, skor sementara, serta umpan balik dan pembahasan setelah pengguna menjawab.
 
-![Quiz](docs/images/04-learning-quiz.webp)
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/54500cd2-4d80-41f2-86e1-06d50ebeb4c2" />
 
 ### Challenge Mode
 
 Halaman Challenge Mode menampilkan tiga level permainan beserta status level, batas kelulusan, dan skor tertinggi.
 
-![Challenge Mode](docs/images/05-challenge-mode.webp)
+<img width="1912" height="1132" alt="image" src="https://github.com/user-attachments/assets/aafed327-cb64-4520-95a1-eb2be6328439" />
+
 
 ## Teknologi yang Digunakan
 
