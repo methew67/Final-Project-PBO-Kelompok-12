@@ -145,6 +145,7 @@ Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** un
 |---|---|---|---|---|---|
 | 1 | 2026-11-29 | Merancang struktur Core Domain dan Assessment Engine | `Domain/Questions/*`, `Quiz.cs`, `QuizResult.cs`, `QuestionResult.cs` | Memberikan ide struktur domain, pembagian tanggung jawab setiap class, serta hubungan antarkelas. | Struktur disesuaikan dengan kebutuhan proyek dan dipahami sebelum diterapkan. |
 | 2 | 2026-11-29 | Membantu proses debugging dan perbaikan kode | `QuizManager.cs`, `ScoreManager.cs`, `QuizCompletedEventArgs.cs`, serta class domain terkait | Membantu menjelaskan alur kode, menemukan kesalahan, dan memberikan saran perbaikan selama pengembangan. | Kode diperiksa dan diuji kembali untuk memastikan fungsinya berjalan sesuai kebutuhan proyek. |
+| 3 | 2026-12-14 | Menambah isi readme | Readme.md | Membuat isi Readme.md  | memberikan file.zip kepada readme agar readme dapat membuat isi dari Readme.md yang sesuai dengan FP GrammaQuest |
 
 ### Ringkasan
 
