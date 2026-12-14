@@ -244,17 +244,17 @@
         {
           "id": "CHL-H-06",
           "type": "multiple_choice",
-          "text": "Our class will visit the museum ___ the afternoon, right ___ lunch.",
-          "options": ["in - after", "on - before", "at - during", "in - on"],
-          "correct": "in - after",
-          "explanation": "Bagian hari memakai 'in the afternoon', dan 'after lunch' berarti tepat setelah makan siang.",
+          "text": "We have an English class ___ 08.00 a.m. ___ Wednesday.",
+          "options": ["at - on", "on - at", "in - on", "at - in"],
+          "correct": "at - on",
+          "explanation": "Preposisi 'at' digunakan untuk jam yang tepat (at 08.00 a.m.), sedangkan 'on' digunakan untuk nama hari (on Wednesday).",
           "points": 1
         },
         {
           "id": "CHL-H-07",
           "type": "multiple_choice",
           "text": "Do not step ___ the wet floor; please wait until it dries.",
-          "options": ["at", "on", "between", "since"],
+          "options": ["at", "on", "between", "in"],
           "correct": "on",
           "explanation": "Preposisi 'on' digunakan untuk permukaan benda, seperti 'on the wet floor'.",
           "points": 1
@@ -262,19 +262,24 @@
         {
           "id": "CHL-H-08",
           "type": "multiple_choice",
-          "text": "___ he felt tired after practice, he still finished his English homework.",
-          "options": ["Although", "Because", "So", "And"],
-          "correct": "Although",
-          "explanation": "'Although' (meskipun) menghubungkan dua ide yang berlawanan: merasa lelah tetapi tetap menyelesaikan tugas.",
+          "text": "He felt tired after Pencak Silat practice, ___ he still finished his English homework.",
+          "options": ["but", "because", "so", "and"],
+          "correct": "but",
+          "explanation": "'But' (tetapi) menghubungkan dua ide yang berlawanan: merasa lelah setelah latihan tetapi tetap menyelesaikan tugas.",
           "points": 1
         },
         {
           "id": "CHL-H-09",
           "type": "multiple_choice",
-          "text": "You can submit your assignment today, ___ you can send it tomorrow morning before 8 a.m.",
-          "options": ["because", "but", "or", "so"],
-          "correct": "or",
-          "explanation": "Kata hubung 'or' (atau) dipakai untuk menyajikan dua pilihan yang dapat dipilih.",
+          "text": "Choose the sentence that uses a connector correctly.",
+          "options": [
+            "Because the library was full, so we studied in the garden.",
+            "The library was full, so we studied in the school garden.",
+            "The library was full because we studied in the school garden.",
+            "We studied in the school garden, but the library was full."
+          ],
+          "correct": "The library was full, so we studied in the school garden.",
+          "explanation": "'Because' dan 'so' tidak dipakai bersamaan dalam satu kalimat. Perpustakaan penuh (sebab) mengakibatkan kami belajar di taman sekolah (akibat), sehingga memakai 'so'.",
           "points": 1
         },
         {
