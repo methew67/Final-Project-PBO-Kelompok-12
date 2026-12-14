@@ -134,3 +134,18 @@ Catatan ini mencatat penggunaan AI oleh **Matthew Adrian Putra (5025251252)** un
 - Kode dan soal dari AI sudah disalin ke repo setelah dibaca dan dijalankan, bukan dipakai tanpa dibaca.
 - Bagian yang belum diverifikasi ditandai `[isi]` dan harus diperbarui sebelum pengumpulan akhir.
 - Penggunaan AI berikutnya (misalnya perbaikan dari temuan uji coba dan Laporan Akhir) akan ditambahkan sebagai entri baru.
+
+
+## Penggunaan AI oleh Ahmad Fateh Eydil Faiq (5025251234) — Core Domain dan Assessment Engine
+
+- **Alat AI:** ChatGPT (OpenAI)
+- **Cakupan:** `Domain/Questions/*`, `Domain/Quiz.cs`, `QuizResult.cs`, `QuestionResult.cs`, `Services/QuizManager.cs`, `ScoreManager.cs`, dan `QuizCompletedEventArgs.cs`.
+
+| No | Tanggal | Tujuan | File/bagian terdampak | Peran AI | Verifikasi oleh Fateh |
+|---|---|---|---|---|---|
+| 1 | 2026-11-29 | Merancang struktur Core Domain dan Assessment Engine | `Domain/Questions/*`, `Quiz.cs`, `QuizResult.cs`, `QuestionResult.cs` | Memberikan ide struktur domain, pembagian tanggung jawab setiap class, serta hubungan antarkelas. | Struktur disesuaikan dengan kebutuhan proyek dan dipahami sebelum diterapkan. |
+| 2 | 2026-11-29 | Membantu proses debugging dan perbaikan kode | `QuizManager.cs`, `ScoreManager.cs`, `QuizCompletedEventArgs.cs`, serta class domain terkait | Membantu menjelaskan alur kode, menemukan kesalahan, dan memberikan saran perbaikan selama pengembangan. | Kode diperiksa dan diuji kembali untuk memastikan fungsinya berjalan sesuai kebutuhan proyek. |
+
+### Ringkasan
+
+ChatGPT digunakan sebagai referensi dalam merancang struktur Core Domain dan Assessment Engine, memahami hubungan antarkelas, serta membantu proses debugging dan perbaikan kode GrammaQuest.
